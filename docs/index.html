@@ -94,6 +94,8 @@
       --accent-roboteam-b: #a855f7;
       --accent-dentis-a: #10b981;
       --accent-dentis-b: #06b6d4;
+      --accent-jabzip-a: #f59e0b;
+      --accent-jabzip-b: #ec4899;
       --font: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
     }
 
@@ -783,10 +785,12 @@
 
     .project--roboteam .project-accent { background: linear-gradient(90deg, var(--accent-roboteam-a), var(--accent-roboteam-b)); }
     .project--dentis  .project-accent { background: linear-gradient(90deg, var(--accent-dentis-a),  var(--accent-dentis-b)); }
+    .project--jabzip  .project-accent { background: linear-gradient(90deg, var(--accent-jabzip-a),  var(--accent-jabzip-b)); }
 
     /* El halo del hover toma el color de la barra de cada producto */
     .project--roboteam { --accent: var(--accent-roboteam-a); }
     .project--dentis   { --accent: var(--accent-dentis-a); }
+    .project--jabzip   { --accent: var(--accent-jabzip-a); }
     .project--roboteam.project--full { --accent: var(--accent-roboteam-b); }
 
     .project--full { grid-column: 1 / -1; }
@@ -804,15 +808,20 @@
       font-size: .85rem;
     }
 
+    /* El prompt y el comando siguen el acento de cada producto, igual que la
+       barra superior: con el índigo fijo, una tarjeta ámbar o verde tenía el
+       "$" de otro color que su propio degradado. */
     .project-install::before {
       content: '$';
-      color: #6366f1;
+      color: var(--accent);
       font-weight: 700;
       flex-shrink: 0;
     }
 
     .project-install code {
-      color: #a5b4fc;
+      /* El fondo de la caja es oscuro en ambos temas, así que el acento se
+         aclara mezclándolo con blanco para que el comando se lea bien. */
+      color: color-mix(in srgb, var(--accent) 45%, #fff);
       letter-spacing: .01em;
     }
 
@@ -827,8 +836,8 @@
       font-size: .75rem;
       font-weight: 500;
       color: var(--muted-light);
-      background: rgba(99,102,241,.07);
-      border: 1px solid rgba(99,102,241,.18);
+      background: color-mix(in srgb, var(--accent) 7%, transparent);
+      border: 1px solid color-mix(in srgb, var(--accent) 18%, transparent);
       padding: .2rem .65rem;
       border-radius: 100px;
     }
@@ -2115,6 +2124,37 @@
           </div>
         </article>
 
+        <article class="project project--jabzip project--full">
+          <div class="project-accent"></div>
+          <div class="project-body">
+            <div class="project-top">
+              <h2>jabzip</h2>
+              <div style="display:flex;gap:.4rem;align-items:center;">
+                <span class="badge badge--founder" data-i18n="work.badge.founder">Founder</span>
+                <span class="badge" data-i18n="work.badge.app">Desktop app</span>
+                <a href="https://jabzip.roboteam.es" target="_blank" rel="noopener" class="project-url">jabzip.roboteam.es ↗</a>
+              </div>
+            </div>
+            <p data-i18n="jabzip.desc">
+              File compression that goes well past ZIP. Its own .jab format turned a real 97 MB folder into a single 17 MB file — 82% smaller, below 7-Zip at its maximum — and a password hides the contents and even the file names, without ever leaving your computer. It still opens the .zip, .7z, .rar and .tar files people send you. Free for personal use on macOS and Linux, with a browser version that installs nothing and a jab command line for servers and automated backups.
+            </p>
+            <div class="project-install"><code>brew install jerges/jabzip/jab</code></div>
+            <div class="project-features">
+              <span data-i18n="jabzip.f1">Own .jab format</span>
+              <span data-i18n="jabzip.f2">Encrypted file names</span>
+              <span data-i18n="jabzip.f3">Opens ZIP · 7z · RAR · TAR</span>
+              <span data-i18n="jabzip.f4">Fast mode 9× quicker than ZIP</span>
+              <span data-i18n="jabzip.f5">Everything runs on your machine</span>
+              <span data-i18n="jabzip.f6">Browser version, no install</span>
+              <span data-i18n="jabzip.f7">Integrity check on every archive</span>
+              <span data-i18n="jabzip.f8">Free for personal use</span>
+            </div>
+            <ul class="tags">
+              <li>macOS · Linux</li><li>CLI jab</li><li>Homebrew · APT · RPM</li><li>Docker</li><li>In-browser</li><li>Stripe</li>
+            </ul>
+          </div>
+        </article>
+
         <article class="project project--roboteam project--full">
           <div class="project-accent"></div>
           <div class="project-body">
@@ -2362,7 +2402,7 @@
             Across companies like El Corte Inglés, Knowmadmood, JumboTours, Concatel, Avoris, Juniper, Banesco, TCS and Movilnet — designing microservice architectures, event-driven systems with Kafka and cloud infrastructure on AWS and Azure. Currently working at Knowmadmood and El Corte Inglés.
           </p>
           <p data-i18n="about.p2">
-            Alongside that, I build my own products. Roboteam, Dentis and Adakadavra —
+            Alongside that, I build my own products. Roboteam, Dentis, jabzip and Adakadavra —
             built from scratch, 100% my code, running on my servers.
             Same rigour as enterprise, applied to problems I care about.
           </p>
@@ -2850,6 +2890,16 @@
         'work.label':        'My products',
         'work.sub':          'Personal products I built and run alongside my professional work — my code, my servers, my vision.',
         'work.badge.founder':'Founder',
+        'work.badge.app':    'Desktop app',
+        'jabzip.desc':       'File compression that goes well past ZIP. Its own .jab format turned a real 97 MB folder into a single 17 MB file — 82% smaller, below 7-Zip at its maximum — and a password hides the contents and even the file names, without ever leaving your computer. It still opens the .zip, .7z, .rar and .tar files people send you. Free for personal use on macOS and Linux, with a browser version that installs nothing and a jab command line for servers and automated backups.',
+        'jabzip.f1':         'Own .jab format',
+        'jabzip.f2':         'Encrypted file names',
+        'jabzip.f3':         'Opens ZIP · 7z · RAR · TAR',
+        'jabzip.f4':         'Fast mode 9× quicker than ZIP',
+        'jabzip.f5':         'Everything runs on your machine',
+        'jabzip.f6':         'Browser version, no install',
+        'jabzip.f7':         'Integrity check on every archive',
+        'jabzip.f8':         'Free for personal use',
         'roboteam.desc':     'Your team of AI agents working for you 24/7. 9 specialized agents — from secretary to trader — automating your business via Telegram, WhatsApp and Slack.',
         'cli.desc':          'Terminal client for the RoboTeam AI agents. Real-time streaming, file editing with diff preview, background tasks and AI-powered git commits — all from the shell.',
         'cli.f1':            'Interactive REPL',
@@ -2882,7 +2932,7 @@
         'about.h1':          'Since 2008,',
         'about.h2':          'shipping products.',
         'about.p1':          'Across companies like El Corte Inglés, Knowmadmood, JumboTours, Concatel, Avoris, Juniper, Banesco, TCS and Movilnet — designing microservice architectures, event-driven systems with Kafka and cloud infrastructure on AWS and Azure. Currently working at Knowmadmood and El Corte Inglés.',
-        'about.p2':          'Alongside that, I build my own products. Roboteam, Dentis and Adakadavra — built from scratch, 100% my code, running on my servers. Same rigour as enterprise, applied to problems I care about.',
+        'about.p2':          'Alongside that, I build my own products. Roboteam, Dentis, jabzip and Adakadavra — built from scratch, 100% my code, running on my servers. Same rigour as enterprise, applied to problems I care about.',
         'about.p3':          'Based in Spain. Available for projects worldwide. I work fast, communicate clearly, and ship things that work.',
         'stack.label':       'Stack',
         'contact.label':     "Let's build something",
@@ -2994,6 +3044,16 @@
         'work.label':        'Mis productos',
         'work.sub':          'Productos personales que construyo y gestiono en paralelo a mi trabajo profesional — mi código, mis servidores, mi visión.',
         'work.badge.founder':'Founder',
+        'work.badge.app':    'App de escritorio',
+        'jabzip.desc':       'Compresión de archivos que va bastante más allá del ZIP. Su formato propio .jab dejó una carpeta real de 97 MB en un único archivo de 17 MB —un 82 % menos, por debajo de 7-Zip al máximo— y con contraseña oculta el contenido y hasta los nombres de los ficheros, sin que esa contraseña salga nunca de tu ordenador. Sigue abriendo los .zip, .7z, .rar y .tar que te envían. Gratis para uso personal en macOS y Linux, con versión en el navegador sin instalar nada y una línea de comandos jab para servidores y copias automáticas.',
+        'jabzip.f1':         'Formato propio .jab',
+        'jabzip.f2':         'Oculta los nombres de los ficheros',
+        'jabzip.f3':         'Abre ZIP · 7z · RAR · TAR',
+        'jabzip.f4':         'Modo rápido 9× más veloz que ZIP',
+        'jabzip.f5':         'Todo ocurre en tu ordenador',
+        'jabzip.f6':         'Versión web, sin instalar nada',
+        'jabzip.f7':         'Comprobación de integridad al terminar',
+        'jabzip.f8':         'Gratis para uso personal',
         'roboteam.desc':     'Tu equipo de agentes IA trabajando por ti las 24h. 9 agentes especializados — de secretaria a trader — automatizando tu negocio por Telegram, WhatsApp y Slack.',
         'cli.desc':          'Cliente de terminal para los agentes IA de RoboTeam. Streaming en tiempo real, edición de archivos con vista previa de diff, tareas en segundo plano y commits generados por IA — todo desde la shell.',
         'cli.f1':            'REPL interactivo',
@@ -3026,7 +3086,7 @@
         'about.h1':          'Desde 2008,',
         'about.h2':          'creando productos.',
         'about.p1':          'En empresas como El Corte Inglés, Knowmadmood, JumboTours, Concatel, Avoris, Juniper, Banesco, TCS y Movilnet — diseñando arquitecturas de microservicios, sistemas event-driven con Kafka e infraestructura cloud en AWS y Azure. Actualmente trabajando en Knowmadmood y El Corte Inglés.',
-        'about.p2':          'Además, construyo mis propios productos. Roboteam, Dentis y Adakadavra — desde cero, 100% mi código, corriendo en mis servidores. El mismo rigor que en enterprise, aplicado a problemas que me importan.',
+        'about.p2':          'Además, construyo mis propios productos. Roboteam, Dentis, jabzip y Adakadavra — desde cero, 100% mi código, corriendo en mis servidores. El mismo rigor que en enterprise, aplicado a problemas que me importan.',
         'about.p3':          'Basado en España. Disponible para proyectos en todo el mundo. Trabajo rápido, me comunico con claridad y entrego cosas que funcionan.',
         'stack.label':       'Stack',
         'contact.label':     'Construyamos algo',
