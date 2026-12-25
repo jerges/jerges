@@ -1,26 +1,31 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jerges Bello — Your idea, in production.</title>
-  <meta name="description" content="Software Architect &amp; AI Builder, shipping production systems since 2008. Backend systems, AI agents and automation tools — from idea to production." />
+  <title>Jerges Bello | Arquitecto de software y agentes de IA</title>
+  <meta name="description" content="Jerges Bello, arquitecto de software en España. Desarrollo sistemas backend, agentes de IA, automatizaciones, webs y apps, de la idea a producción, desde 2008." />
+  <link rel="canonical" href="https://jerges.roboteam.es/" />
+  <link rel="alternate" hreflang="es" href="https://jerges.roboteam.es/" />
+  <link rel="alternate" hreflang="en" href="https://jerges.roboteam.es/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://jerges.roboteam.es/en/" />
 
   <!-- Open Graph -->
   <meta property="og:type"        content="website" />
   <meta property="og:url"         content="https://jerges.roboteam.es/" />
   <meta property="og:site_name"   content="Jerges Bello" />
-  <meta property="og:title"       content="Jerges Bello — Your idea, in production." />
-  <meta property="og:description" content="Software Architect &amp; AI Builder, shipping production systems since 2008. Backend systems, AI agents and automation tools — from idea to production." />
+  <meta property="og:title"       content="Jerges Bello | Arquitecto de software y agentes de IA" />
+  <meta property="og:description" content="Jerges Bello, arquitecto de software en España. Desarrollo sistemas backend, agentes de IA, automatizaciones, webs y apps, de la idea a producción, desde 2008." />
   <meta property="og:image"       content="https://jerges.roboteam.es/assets/og-preview.png" />
   <meta property="og:image:width"  content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:locale"      content="es_ES" />
+  <meta property="og:locale:alternate" content="en_US" />
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card"        content="summary_large_image" />
-  <meta name="twitter:title"       content="Jerges Bello — Your idea, in production." />
-  <meta name="twitter:description" content="Software Architect &amp; AI Builder, shipping production systems since 2008. Backend systems, AI agents and automation tools — from idea to production." />
+  <meta name="twitter:title"       content="Jerges Bello | Arquitecto de software y agentes de IA" />
+  <meta name="twitter:description" content="Jerges Bello, arquitecto de software en España. Desarrollo sistemas backend, agentes de IA, automatizaciones, webs y apps, de la idea a producción, desde 2008." />
   <meta name="twitter:image"       content="https://jerges.roboteam.es/assets/og-preview.png" />
 
   <!-- JSON-LD Structured Data -->
@@ -31,8 +36,8 @@
     "name": "Jerges Bello",
     "url": "https://jerges.roboteam.es",
     "email": "jergesbello@roboteam.es",
-    "jobTitle": "Software Architect & AI Builder",
-    "description": "Software Architect and AI Builder, designing backend systems, AI agents and automation tools since 2008. Based in Spain, available worldwide.",
+    "jobTitle": "Arquitecto de software y desarrollador de agentes de IA",
+    "description": "Jerges Bello, arquitecto de software en España. Desarrollo sistemas backend, agentes de IA, automatizaciones, webs y apps, de la idea a producción, desde 2008.",
     "image": "https://jerges.roboteam.es/assets/og-preview.png",
     "sameAs": [
       "https://github.com/jerges",
@@ -61,7 +66,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml" />
+  <link rel="icon" href="/assets/logo-mark.svg" type="image/svg+xml" />
 
   <!-- Debe existir antes del marcado: los onerror de los logos disparan durante el parseo -->
   <script>
@@ -161,6 +166,8 @@
       font-size: .75rem;
       font-weight: 600;
       letter-spacing: .05em;
+      line-height: normal;
+      text-decoration: none;
       color: var(--muted-light);
       padding: .3rem .6rem;
       border-radius: 5px;
@@ -229,7 +236,7 @@
     }
 
     /* ── HERO BRAND NAME ────────────── */
-    .hero-brand { margin-bottom: 2rem; }
+    .hero-brand { margin-bottom: 2rem; font: inherit; }
 
     .hero-brand-name {
       font-size: clamp(5.5rem, 20vw, 13rem);
@@ -1924,8 +1931,8 @@
 
     <div class="nav-right">
       <div class="lang-switcher" role="group" aria-label="Language">
-        <button class="lang-btn" data-lang="en">EN</button>
-        <button class="lang-btn" data-lang="es">ES</button>
+        <a class="lang-btn" href="/en/" hreflang="en" lang="en" aria-label="English">EN</a>
+        <a class="lang-btn active" aria-current="page" href="/" hreflang="es" lang="es" aria-label="Español">ES</a>
       </div>
       <button class="theme-btn" id="theme-btn" aria-label="Toggle theme">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -1939,7 +1946,7 @@
           <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
         </svg>
       </button>
-      <a href="#audit" class="nav-cta" data-i18n="nav.cta">Get in touch</a>
+      <a href="#audit" class="nav-cta">Hablemos</a>
     </div>
   </nav>
 
@@ -1949,67 +1956,65 @@
     <section id="hero">
       <div class="available-badge ha" style="--d:0ms">
         <span class="dot"></span>
-        <span data-i18n="hero.badge">Available for projects</span>
+        <span>Disponible para proyectos</span>
       </div>
 
-      <div class="hero-brand ha" style="--d:80ms">
+      <h1 class="hero-brand ha" style="--d:80ms">
         <span class="hero-brand-name" id="hero-name"><span class="hn-bar" aria-hidden="true"></span><span class="hn-clip">Jerges</span></span>
-        <span class="hero-brand-sub">Bello &nbsp;·&nbsp; <span data-i18n="hero.role">Software Architect &amp; AI Builder</span></span>
-      </div>
+        <span class="hero-brand-sub">Bello &nbsp;·&nbsp; <span>Arquitecto de software y agentes de IA</span></span>
+      </h1>
 
       <p class="hero-tagline ha" style="--d:180ms">
-        <span data-i18n="hero.h1a">Your idea,</span><br />
-        <span class="gradient-text" data-i18n="hero.h1b">in production.</span>
+        <span>Tu idea,</span><br />
+        <span class="gradient-text">en producción.</span>
       </p>
       <div class="hero-chips ha" style="--d:280ms">
-        <span class="hero-chip" style="--accent:#6366f1" data-i18n="chip.webs">Webs</span>
-        <span class="hero-chip" style="--accent:#06b6d4" data-i18n="chip.apps">Apps</span>
-        <span class="hero-chip" style="--accent:#10b981" data-i18n="chip.mobile">Mobile</span>
+        <span class="hero-chip" style="--accent:#6366f1">Webs</span>
+        <span class="hero-chip" style="--accent:#06b6d4">Apps</span>
+        <span class="hero-chip" style="--accent:#10b981">Mobile</span>
         <span class="hero-chip hero-chip--ai" style="--accent:#a855f7">
           <span class="chip-spark">✦</span>
-          <span data-i18n="chip.ai">AI Agents</span>
+          <span>Agentes IA</span>
         </span>
-        <span class="hero-chip" style="--accent:#f59e0b" data-i18n="chip.automation">Automation</span>
+        <span class="hero-chip" style="--accent:#f59e0b">Automatización</span>
       </div>
-      <p class="hero-sub ha" style="--d:360ms" data-i18n="hero.sub">
-        Backend systems, AI agents and automation tools — from idea to production.
-      </p>
+      <p class="hero-sub ha" style="--d:360ms">Sistemas backend, agentes IA y herramientas de automatización — de la idea a producción.</p>
 
       <div class="hero-stats ha" style="--d:440ms">
         <div class="stat">
-          <span class="stat-n"><span data-since="2008">18</span> <span class="stat-unit" data-i18n="stat.years.unit">years</span></span>
-          <span class="stat-l" data-i18n="stat.years">(since 2008)</span>
+          <span class="stat-n"><span data-since="2008">18</span> <span class="stat-unit">años</span></span>
+          <span class="stat-l">(desde 2008)</span>
         </div>
         <div class="stat">
-          <span class="stat-n" data-count="2">2</span>
-          <span class="stat-l" data-i18n="stat.products">live products</span>
+          <span class="stat-n" data-count="4">4</span>
+          <span class="stat-l">productos en producción</span>
         </div>
         <div class="stat">
           <span class="stat-n" data-count="9">9</span>
-          <span class="stat-l" data-i18n="stat.agents">AI agents active</span>
+          <span class="stat-l">agentes IA activos</span>
         </div>
         <div class="stat">
           <span class="stat-n" data-count="3">3</span>
-          <span class="stat-l" data-i18n="stat.companies">enterprise teams led</span>
+          <span class="stat-l">equipos enterprise liderados</span>
         </div>
       </div>
 
-      <a href="#work" class="scroll-cta ha" style="--d:540ms" data-i18n="hero.scroll">See my work ↓</a>
+      <a href="#work" class="scroll-cta ha" style="--d:540ms">Ver mi trabajo ↓</a>
     </section>
 
 
     <!-- WHAT I BUILD -->
     <section id="builds">
-      <p class="section-label" data-i18n="builds.label">What I build</p>
+      <p class="section-label">Qué construyo</p>
       <div class="builds-grid">
 
         <a class="build-card-link" data-span="3" href="#audit">
         <div class="build-card" style="--accent:#6366f1">
           <span class="build-idx">01</span>
           <div class="build-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3c-3 4-3 14 0 18"/><path d="M12 3c3 4 3 14 0 18"/><line x1="3.5" y1="9" x2="20.5" y2="9"/><line x1="3.5" y1="15" x2="20.5" y2="15"/></svg></div>
-          <h3 data-i18n="builds.webs.title">Webs</h3>
+          <h3>Webs</h3>
           <p class="build-meta">Landing pages · Corporate · Product</p>
-          <p data-i18n="builds.webs.desc">Landing pages that convert, corporate sites that build trust and product webs that sell — pixel-perfect design with blazing-fast performance.</p>
+          <p>Landing pages que convierten, webs corporativas que generan confianza y webs de producto que venden — diseño perfecto al píxel con rendimiento extremo.</p>
           <span class="build-arrow">↗</span>
         </div>
         </a>
@@ -2018,9 +2023,9 @@
         <div class="build-card" style="--accent:#06b6d4">
           <span class="build-idx">02</span>
           <div class="build-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M2 8h20"/><line x1="9" y1="21" x2="15" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/><path d="M7.5 12l-2 1.5 2 1.5"/><path d="M16.5 12l2 1.5-2 1.5"/></svg></div>
-          <h3 data-i18n="builds.apps.title">Apps</h3>
+          <h3>Apps</h3>
           <p class="build-meta">E-commerce · Backoffice · APIs</p>
-          <p data-i18n="builds.apps.desc">E-commerce platforms, backoffice tools and custom APIs — full-stack products engineered to scale from day one.</p>
+          <p>Plataformas de e-commerce, herramientas de backoffice y APIs a medida — productos full-stack diseñados para escalar desde el primer día.</p>
           <span class="build-arrow">↗</span>
         </div>
         </a>
@@ -2029,14 +2034,14 @@
         <div class="build-card" style="--accent:#a855f7">
           <span class="build-idx">03</span>
           <div class="build-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="17" r="2"/><circle cx="19" cy="17" r="2"/><circle cx="12" cy="17" r="2"/><line x1="12" y1="7" x2="12" y2="15"/><line x1="10.8" y1="6.4" x2="6.2" y2="15.3"/><line x1="13.2" y1="6.4" x2="17.8" y2="15.3"/><line x1="7" y1="17" x2="10" y2="17"/><line x1="14" y1="17" x2="17" y2="17"/></svg></div>
-          <h3 data-i18n="builds.ai.title">AI Agents</h3>
-          <p data-i18n="builds.ai.desc">9 specialized agents — from secretary to trader — running your business around the clock. They respond, execute and automate via Telegram, WhatsApp and Slack. You sleep, they work.</p>
+          <h3>Agentes IA</h3>
+          <p>9 agentes especializados — de secretaria a trader — trabajando por tu negocio sin parar. Responden, ejecutan y automatizan por Telegram, WhatsApp y Slack. Tú descansas, ellos trabajan.</p>
           <div class="build-proof">
-            <span><b>9</b> <span data-i18n="builds.ai.p1">agents in production</span></span>
+            <span><b>9</b> <span>agentes en producción</span></span>
             <i></i>
-            <span data-i18n="builds.ai.p2">Running 24/7</span>
+            <span>Funcionando 24/7</span>
             <i></i>
-            <span data-i18n="builds.ai.p3">Bedrock · Spring AI · RAG</span>
+            <span>Bedrock · Spring AI · RAG</span>
           </div>
           <span class="build-arrow">↗</span>
         </div>
@@ -2046,9 +2051,9 @@
         <div class="build-card" style="--accent:#10b981">
           <span class="build-idx">04</span>
           <div class="build-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M5 6.5h14"/><path d="M5 17.5h14"/><line x1="9.5" y1="20" x2="14.5" y2="20"/><rect x="8" y="9.5" width="3" height="3" rx=".75"/><rect x="13" y="9.5" width="3" height="3" rx=".75"/><line x1="8" y1="14.5" x2="16" y2="14.5"/></svg></div>
-          <h3 data-i18n="builds.mobile.title">Mobile</h3>
+          <h3>Mobile</h3>
           <p class="build-meta">iOS · Android · React Native</p>
-          <p data-i18n="builds.mobile.desc">Native-quality iOS and Android apps built with React Native — one codebase, two platforms, shipped fast. From idea to the App Store and Google Play.</p>
+          <p>Apps iOS y Android con calidad nativa usando React Native — una sola base de código, dos plataformas, entregadas rápido. De la idea a la App Store y Google Play.</p>
           <span class="build-arrow">↗</span>
         </div>
         </a>
@@ -2057,8 +2062,8 @@
         <div class="build-card" style="--accent:#f59e0b">
           <span class="build-idx">05</span>
           <div class="build-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="1 4 1 10 7 10"/><polyline points="23 20 23 14 17 14"/><path d="M20.49 9A9 9 0 0 0 5.64 5.64L1 10m22 4l-4.64 4.36A9 9 0 0 1 3.51 15"/></svg></div>
-          <h3 data-i18n="builds.auto.title">Automation</h3>
-          <p data-i18n="builds.auto.desc">Kafka-powered pipelines, webhook integrations and smart workflows that kill repetition — so your business runs itself.</p>
+          <h3>Automatización</h3>
+          <p>Pipelines con Kafka, integraciones por webhooks y flujos inteligentes que eliminan la repetición — para que tu negocio funcione solo.</p>
           <span class="build-arrow">↗</span>
         </div>
         </a>
@@ -2067,9 +2072,9 @@
         <div class="build-card" style="--accent:#8b5cf6">
           <span class="build-idx">06</span>
           <div class="build-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12,2 14.6,3.5 14.6,6.5 12,8 9.4,6.5 9.4,3.5"/><polygon points="5.5,13.5 8.1,15 8.1,18 5.5,19.5 2.9,18 2.9,15"/><polygon points="18.5,13.5 21.1,15 21.1,18 18.5,19.5 15.9,18 15.9,15"/><line x1="12" y1="8" x2="5.5" y2="13.5"/><line x1="12" y1="8" x2="18.5" y2="13.5"/></svg></div>
-          <h3 data-i18n="builds.arch.title">Architecture</h3>
+          <h3>Arquitectura</h3>
           <p class="build-meta">Microservices · Event-driven · Cloud</p>
-          <p data-i18n="builds.arch.desc">Designing systems that don't fall over since 2008. CQRS, event sourcing, microservices — built for the teams at El Corte Inglés, Barceló and JumboTours, now available for you.</p>
+          <p>Diseñando sistemas que no caen desde 2008. CQRS, event sourcing, microservicios — construidos para los equipos de El Corte Inglés, Barceló y JumboTours, ahora disponibles para ti.</p>
           <span class="build-arrow">↗</span>
         </div>
         </a>
@@ -2079,8 +2084,8 @@
 
     <!-- WORK -->
     <section id="work">
-      <p class="section-label" data-i18n="work.label">My products</p>
-      <p class="section-sub" data-i18n="work.sub">Personal products I built and run alongside my professional work — my code, my servers, my vision.</p>
+      <p class="section-label">Mis productos</p>
+      <p class="section-sub">Productos personales que construyo y gestiono en paralelo a mi trabajo profesional — mi código, mis servidores, mi visión.</p>
       <div class="project-grid">
 
         <article class="project project--roboteam">
@@ -2089,15 +2094,11 @@
             <div class="project-top">
               <h2>Roboteam</h2>
               <div style="display:flex;gap:.4rem;align-items:center;">
-                <span class="badge badge--founder" data-i18n="work.badge.founder">Founder</span>
+                <span class="badge badge--founder">Founder</span>
                 <a href="https://www.roboteam.es" target="_blank" rel="noopener" class="project-url">roboteam.es ↗</a>
               </div>
             </div>
-            <p data-i18n="roboteam.desc">
-              Your team of AI agents working for you 24/7. 9 specialized agents —
-              from secretary to trader — automating your business via
-              Telegram, WhatsApp and Slack.
-            </p>
+            <p>Tu equipo de agentes IA trabajando por ti las 24h. 9 agentes especializados — de secretaria a trader — automatizando tu negocio por Telegram, WhatsApp y Slack.</p>
             <ul class="tags">
               <li>AI Agents</li><li>TypeScript</li><li>Telegram</li><li>WhatsApp</li><li>Slack</li>
             </ul>
@@ -2110,14 +2111,12 @@
             <div class="project-top">
               <h2>Dentis</h2>
               <div style="display:flex;gap:.4rem;align-items:center;">
-                <span class="badge badge--founder" data-i18n="work.badge.founder">Founder</span>
+                <span class="badge badge--founder">Founder</span>
                 <span class="badge">SaaS</span>
                 <a href="https://d3tv842cpzfh1w.cloudfront.net" target="_blank" rel="noopener" class="project-url">dentis ↗</a>
               </div>
             </div>
-            <p data-i18n="dentis.desc">
-              Multi-tenant SaaS for dental clinic management. 9 hexagonal Maven modules — scheduling, digital clinical records with interactive odontogram, billing, document management and an AI clinical assistant. RAG over clinic documents powered by Amazon Bedrock Nova Pro, with real-time PubMed search, drug interaction checks (RxNorm), ICD-10 lookup and dosage calculation — streamed live via SSE.
-            </p>
+            <p>SaaS multi-tenant para gestión de clínicas dentales. 9 módulos Maven hexagonales — agenda, historia clínica digital con odontograma interactivo, facturación, gestión documental y asistente IA clínico. RAG sobre documentos de la clínica con Amazon Bedrock Nova Pro, búsqueda PubMed en tiempo real, validación de fármacos (RxNorm), ICD-10 y cálculo de dosis — todo en streaming SSE.</p>
             <ul class="tags">
               <li>Java 25 · Spring Boot 4</li><li>Angular 18</li><li>Amazon Bedrock Nova Pro</li><li>Spring AI · pgvector</li><li>PostgreSQL 16</li><li>AWS S3 · Terraform</li>
             </ul>
@@ -2130,27 +2129,25 @@
             <div class="project-top">
               <h2>jabzip</h2>
               <div style="display:flex;gap:.4rem;align-items:center;">
-                <span class="badge badge--founder" data-i18n="work.badge.founder">Founder</span>
-                <span class="badge" data-i18n="work.badge.app">Desktop app</span>
+                <span class="badge badge--founder">Founder</span>
+                <span class="badge">App de escritorio</span>
                 <a href="https://jabzip.roboteam.es" target="_blank" rel="noopener" class="project-url">jabzip.roboteam.es ↗</a>
               </div>
             </div>
-            <p data-i18n="jabzip.desc">
-              File compression that goes well past ZIP. Its own .jab format turned a real 97 MB folder into a single 17 MB file — 82% smaller, below 7-Zip at its maximum — and a password hides the contents and even the file names, without ever leaving your computer. It still opens the .zip, .7z, .rar and .tar files people send you. Free for personal use on macOS and Linux, with a browser version that installs nothing and a jab command line for servers and automated backups.
-            </p>
+            <p>Compresión de archivos que va bastante más allá del ZIP. Su formato propio .jab dejó una carpeta real de 97 MB en un único archivo de 17 MB —un 82 % menos, por debajo de 7-Zip al máximo— y con contraseña oculta el contenido y hasta los nombres de los ficheros, sin que esa contraseña salga nunca de tu ordenador. Sigue abriendo los .zip, .7z, .rar y .tar que te envían. Gratis para uso personal en Windows, macOS y Linux, con versión en el navegador sin instalar nada y una línea de comandos jab para servidores y copias automáticas.</p>
             <div class="project-install"><code>brew install jerges/jabzip/jab</code></div>
             <div class="project-features">
-              <span data-i18n="jabzip.f1">Own .jab format</span>
-              <span data-i18n="jabzip.f2">Encrypted file names</span>
-              <span data-i18n="jabzip.f3">Opens ZIP · 7z · RAR · TAR</span>
-              <span data-i18n="jabzip.f4">Fast mode 9× quicker than ZIP</span>
-              <span data-i18n="jabzip.f5">Everything runs on your machine</span>
-              <span data-i18n="jabzip.f6">Browser version, no install</span>
-              <span data-i18n="jabzip.f7">Integrity check on every archive</span>
-              <span data-i18n="jabzip.f8">Free for personal use</span>
+              <span>Formato propio .jab</span>
+              <span>Oculta los nombres de los ficheros</span>
+              <span>Abre ZIP · 7z · RAR · TAR</span>
+              <span>Modo rápido 9× más veloz que ZIP</span>
+              <span>Todo ocurre en tu ordenador</span>
+              <span>Versión web, sin instalar nada</span>
+              <span>Comprobación de integridad al terminar</span>
+              <span>Gratis para uso personal</span>
             </div>
             <ul class="tags">
-              <li>macOS · Linux</li><li>CLI jab</li><li>Homebrew · APT · RPM</li><li>Docker</li><li>In-browser</li><li>Stripe</li>
+              <li>Windows · macOS · Linux</li><li>CLI jab</li><li>Homebrew · APT · RPM</li><li>Docker</li><li>In-browser</li><li>Stripe</li>
             </ul>
           </div>
         </article>
@@ -2161,23 +2158,21 @@
             <div class="project-top">
               <h2>RoboTeam CLI</h2>
               <div style="display:flex;gap:.4rem;align-items:center;">
-                <span class="badge badge--founder" data-i18n="work.badge.founder">Founder</span>
+                <span class="badge badge--founder">Founder</span>
                 <span class="badge">npm</span>
               </div>
             </div>
-            <p data-i18n="cli.desc">
-              Terminal client for the RoboTeam AI agents. Type <code style="font-size:.85em;color:#a5b4fc;font-family:monospace">roboteam</code> and start working — agents respond with real-time streaming, read and edit your local files, and show a diff before applying any change.
-            </p>
+            <p>Cliente de terminal para los agentes IA de RoboTeam. Streaming en tiempo real, edición de archivos con vista previa de diff, tareas en segundo plano y commits generados por IA — todo desde la shell.</p>
             <div class="project-install"><code>npm install -g roboteam</code></div>
             <div class="project-features">
-              <span data-i18n="cli.f1">Interactive REPL</span>
-              <span data-i18n="cli.f2">File editing + diff preview</span>
-              <span data-i18n="cli.f3">Background tasks (&amp;)</span>
-              <span data-i18n="cli.f4">AI commit generator</span>
-              <span data-i18n="cli.f5">Code review via pipe</span>
-              <span data-i18n="cli.f6">10 specialized agents</span>
-              <span data-i18n="cli.f7">Context compression</span>
-              <span data-i18n="cli.f8">Permission system</span>
+              <span>REPL interactivo</span>
+              <span>Edición de archivos + diff</span>
+              <span>Tareas en segundo plano (&amp;)</span>
+              <span>Commits generados por IA</span>
+              <span>Code review por pipe</span>
+              <span>10 agentes especializados</span>
+              <span>Compresión de contexto</span>
+              <span>Sistema de permisos</span>
             </div>
             <ul class="tags">
               <li>TypeScript · Node.js</li><li>AWS Lambda</li><li>Cognito</li><li>Streaming SSE</li><li>API Gateway</li>
@@ -2190,31 +2185,31 @@
 
     <!-- HOW I WORK -->
     <section id="process">
-      <p class="section-label" data-i18n="process.label">How I work</p>
+      <p class="section-label">Cómo trabajo</p>
       <div class="process-grid">
 
         <div class="process-step">
           <span class="process-n">01</span>
-          <h4 data-i18n="process.s1.title">Listen</h4>
-          <p data-i18n="process.s1.desc">I start by understanding the real problem, not just the brief. Most software fails because it solves the wrong thing.</p>
+          <h4>Escucho</h4>
+          <p>Empiezo entendiendo el problema real, no solo el brief. La mayoría del software falla porque resuelve lo equivocado.</p>
         </div>
 
         <div class="process-step">
           <span class="process-n">02</span>
-          <h4 data-i18n="process.s2.title">Architect</h4>
-          <p data-i18n="process.s2.desc">Before a single line of code, I design the system. Tech choices, data flow, integrations — mapped before they become technical debt.</p>
+          <h4>Diseño</h4>
+          <p>Antes de una sola línea de código, diseño el sistema. Tecnología, flujo de datos, integraciones — todo mapeado antes de que se convierta en deuda técnica.</p>
         </div>
 
         <div class="process-step">
           <span class="process-n">03</span>
-          <h4 data-i18n="process.s3.title">Ship</h4>
-          <p data-i18n="process.s3.desc">Fast iterations, real feedback. I deploy early and often. "In production" isn't the finish line — it's where the real work starts.</p>
+          <h4>Entrego</h4>
+          <p>Iteraciones rápidas, feedback real. Despliego pronto y a menudo. &quot;En producción&quot; no es la meta — es donde empieza el trabajo de verdad.</p>
         </div>
 
         <div class="process-step">
           <span class="process-n">04</span>
-          <h4 data-i18n="process.s4.title">Code clean</h4>
-          <p data-i18n="process.s4.desc">Every project follows Clean Code and SOLID principles — descriptive names, single-responsibility functions, decoupled layers. Code the next developer can read in seconds. <a href="https://github.com/jerges/clean_code" target="_blank" rel="noopener" style="color:var(--muted-light);text-decoration:underline;text-underline-offset:3px;">See my principles →</a></p>
+          <h4>Código limpio</h4>
+          <p>Cada proyecto sigue principios de Clean Code y SOLID — nombres descriptivos, funciones con una sola responsabilidad, capas desacopladas. Código que el siguiente desarrollador puede leer en segundos.</p>
         </div>
 
       </div>
@@ -2222,7 +2217,7 @@
 
     <!-- SERVICES -->
     <section id="services">
-      <p class="section-label" data-i18n="services.label">Services</p>
+      <p class="section-label">Servicios</p>
       <div class="services-grid">
 
         <!-- Architecture & Consulting -->
@@ -2236,16 +2231,16 @@
               <line x1="12" y1="8" x2="18.5" y2="13.5"/>
             </svg>
           </div>
-          <div class="svc-title" data-i18n="svc.arch.title">Architecture &amp; Consulting</div>
-          <p class="svc-desc" data-i18n="svc.arch.desc">Technical review and system design for teams that need to scale — without accumulating debt.</p>
+          <h3 class="svc-title">Arquitectura &amp; Consultoría</h3>
+          <p class="svc-desc">Revisión técnica y diseño de sistemas para equipos que necesitan escalar sin acumular deuda técnica.</p>
           <ul class="svc-includes">
-            <li data-i18n="svc.arch.i1">Audit of your current tech stack</li>
-            <li data-i18n="svc.arch.i2">Microservice and cloud architecture design</li>
-            <li data-i18n="svc.arch.i3">Technical documentation and roadmap</li>
-            <li data-i18n="svc.arch.i4">Weekly sessions + async support</li>
+            <li>Auditoría de tu stack tecnológico actual</li>
+            <li>Diseño de arquitectura de microservicios y cloud</li>
+            <li>Documentación técnica y roadmap</li>
+            <li>Sesiones semanales + soporte asíncrono</li>
           </ul>
-          <div class="svc-ideal" data-i18n="svc.arch.ideal">Ideal for: CTOs · Tech leads · Scaling teams</div>
-          <a href="#audit" class="svc-cta" data-i18n="svc.cta">Let's talk →</a>
+          <div class="svc-ideal">Ideal para: CTOs · Tech leads · Equipos en crecimiento</div>
+          <a href="#audit" class="svc-cta">Hablemos →</a>
         </div>
 
         <!-- AI Agents & Automation -->
@@ -2263,16 +2258,16 @@
               <line x1="14" y1="17" x2="17" y2="17"/>
             </svg>
           </div>
-          <div class="svc-title" data-i18n="svc.ai.title">AI Agents &amp; Automation</div>
-          <p class="svc-desc" data-i18n="svc.ai.desc">Custom AI agents trained on your business — working for you 24/7 via Telegram, WhatsApp and Slack.</p>
+          <h3 class="svc-title">Agentes IA &amp; Automatización</h3>
+          <p class="svc-desc">Agentes IA personalizados entrenados con tu negocio — trabajando por ti 24/7 por Telegram, WhatsApp y Slack.</p>
           <ul class="svc-includes">
-            <li data-i18n="svc.ai.i1">Custom agents for your workflow</li>
-            <li data-i18n="svc.ai.i2">Integration with Telegram, WhatsApp, Slack</li>
-            <li data-i18n="svc.ai.i3">Automation of repetitive processes</li>
-            <li data-i18n="svc.ai.i4">Trained on your documents and data</li>
+            <li>Agentes a medida para tu flujo de trabajo</li>
+            <li>Integración con Telegram, WhatsApp, Slack</li>
+            <li>Automatización de procesos repetitivos</li>
+            <li>Entrenados con tus documentos y datos</li>
           </ul>
-          <div class="svc-ideal" data-i18n="svc.ai.ideal">Ideal for: Businesses that want to scale without hiring</div>
-          <a href="#audit" class="svc-cta" data-i18n="svc.cta">Let's talk →</a>
+          <div class="svc-ideal">Ideal para: Empresas que quieren escalar sin contratar</div>
+          <a href="#audit" class="svc-cta">Hablemos →</a>
         </div>
 
         <!-- Full Product Development -->
@@ -2284,16 +2279,16 @@
               <path d="M20.49 9A9 9 0 0 0 5.64 5.64L1 10m22 4l-4.64 4.36A9 9 0 0 1 3.51 15"/>
             </svg>
           </div>
-          <div class="svc-title" data-i18n="svc.build.title">Full Product Development</div>
-          <p class="svc-desc" data-i18n="svc.build.desc">From idea to production — backend, APIs, mobile or web. One engineer who sees the whole picture.</p>
+          <h3 class="svc-title">Desarrollo de Producto Completo</h3>
+          <p class="svc-desc">De la idea a producción — backend, APIs, mobile o web. Un solo ingeniero que ve el cuadro completo.</p>
           <ul class="svc-includes">
-            <li data-i18n="svc.build.i1">Full backend: API, database, infra</li>
-            <li data-i18n="svc.build.i2">Web, mobile (iOS + Android) or both</li>
-            <li data-i18n="svc.build.i3">Deploy to production with CI/CD</li>
-            <li data-i18n="svc.build.i4">External integrations and third-party APIs</li>
+            <li>Backend completo: API, base de datos, infraestructura</li>
+            <li>Web, mobile (iOS + Android) o ambos</li>
+            <li>Deploy a producción con CI/CD</li>
+            <li>Integraciones externas y APIs de terceros</li>
           </ul>
-          <div class="svc-ideal" data-i18n="svc.build.ideal">Ideal for: Founders · Startups · New products</div>
-          <a href="#audit" class="svc-cta" data-i18n="svc.cta">Let's talk →</a>
+          <div class="svc-ideal">Ideal para: Founders · Startups · Nuevos productos</div>
+          <a href="#audit" class="svc-cta">Hablemos →</a>
         </div>
 
       </div>
@@ -2301,13 +2296,13 @@
 
     <!-- BUSINESS CARD (hidden — the web itself is the card) -->
     <section id="card" style="display:none">
-      <p class="section-label" data-i18n="card.label">Business card</p>
+      <p class="section-label">Tarjeta de visita</p>
 
       <div class="card-showcase">
 
         <!-- FRONT -->
         <div class="card-face-wrap">
-          <span class="card-face-label" data-i18n="card.front">Front</span>
+          <span class="card-face-label">Anverso</span>
           <div class="bc-scale-box" id="bc-front-box">
             <div class="bc-scaler" id="bc-front-scaler">
               <div class="bc-front">
@@ -2332,15 +2327,15 @@
                     </div>
                   </div>
                   <div class="bc-chips">
-                    <span class="bc-chip" data-i18n="chip.mobile">Mobile</span>
-                    <span class="bc-chip bc-chip--ai">✦ <span data-i18n="chip.ai">AI Agents</span></span>
-                    <span class="bc-chip" data-i18n="chip.automation">Automation</span>
+                    <span class="bc-chip">Mobile</span>
+                    <span class="bc-chip bc-chip--ai">✦ <span>Agentes IA</span></span>
+                    <span class="bc-chip">Automatización</span>
                   </div>
                 </div>
 
                 <div class="bc-tagline">
-                  <span class="bc-tagline-l1" data-i18n="hero.h1a">Your idea,</span>
-                  <span class="bc-tagline-l2" data-i18n="hero.h1b">in production.</span>
+                  <span class="bc-tagline-l1">Tu idea,</span>
+                  <span class="bc-tagline-l2">en producción.</span>
                 </div>
 
                 <div class="bc-bottom">
@@ -2358,7 +2353,7 @@
 
         <!-- BACK -->
         <div class="card-face-wrap">
-          <span class="card-face-label" data-i18n="card.back">Back</span>
+          <span class="card-face-label">Reverso</span>
           <div class="bc-scale-box" id="bc-back-box">
             <div class="bc-scaler" id="bc-back-scaler">
               <div class="bc-back">
@@ -2370,14 +2365,14 @@
                   </svg>
                 </div>
                 <div class="bc-back-name">Jerges <span style="font-weight:300;opacity:.7">Bello</span></div>
-                <div class="bc-back-tagline" data-i18n="hero.sub-short">Your idea, in production.</div>
+                <div class="bc-back-tagline">Tu idea, en producción.</div>
                 <div class="bc-divider"></div>
                 <div class="bc-services">
-                  <span class="bc-service" data-i18n="chip.apps">Apps</span>
+                  <span class="bc-service">Apps</span>
                   <span class="bc-dot"></span>
-                  <span class="bc-service" data-i18n="chip.ai">AI Agents</span>
+                  <span class="bc-service">Agentes IA</span>
                   <span class="bc-dot"></span>
-                  <span class="bc-service" data-i18n="chip.automation">Automation</span>
+                  <span class="bc-service">Automatización</span>
                 </div>
               </div>
             </div>
@@ -2389,27 +2384,18 @@
 
     <!-- ABOUT -->
     <section id="about">
-      <p class="section-label" data-i18n="about.label">About</p>
+      <p class="section-label">Sobre mí</p>
       <div class="about-grid">
         <div class="about-left">
           <h3>
-            <span data-i18n="about.h1">Since 2008,</span><br />
-            <span data-i18n="about.h2">shipping products.</span>
+            <span>Desde 2008,</span><br />
+            <span>creando productos.</span>
           </h3>
         </div>
         <div class="about-right">
-          <p data-i18n="about.p1">
-            Across companies like El Corte Inglés, Knowmadmood, JumboTours, Concatel, Avoris, Juniper, Banesco, TCS and Movilnet — designing microservice architectures, event-driven systems with Kafka and cloud infrastructure on AWS and Azure. Currently working at Knowmadmood and El Corte Inglés.
-          </p>
-          <p data-i18n="about.p2">
-            Alongside that, I build my own products. Roboteam, Dentis, jabzip and Adakadavra —
-            built from scratch, 100% my code, running on my servers.
-            Same rigour as enterprise, applied to problems I care about.
-          </p>
-          <p data-i18n="about.p3">
-            Based in Spain. Available for projects worldwide. I work fast,
-            communicate clearly, and ship things that work.
-          </p>
+          <p>En empresas como El Corte Inglés, Knowmadmood, JumboTours, Concatel, Avoris, Juniper, Banesco, TCS y Movilnet — diseñando arquitecturas de microservicios, sistemas event-driven con Kafka e infraestructura cloud en AWS y Azure. Actualmente trabajando en Knowmadmood y El Corte Inglés.</p>
+          <p>Además, construyo mis propios productos. Roboteam, Dentis, jabzip y Adakadavra — desde cero, 100% mi código, corriendo en mis servidores. El mismo rigor que en enterprise, aplicado a problemas que me importan.</p>
+          <p>Basado en España. Disponible para proyectos en todo el mundo. Trabajo rápido, me comunico con claridad y entrego cosas que funcionan.</p>
         </div>
       </div>
     </section>
@@ -2417,7 +2403,7 @@
     <!-- COMPANIES TICKER -->
     <section id="companies">
       <div class="companies-header">
-        <p class="section-label" data-i18n="companies.label">Companies I've worked with</p>
+        <p class="section-label">Empresas en las que he trabajado</p>
       </div>
       <div class="ticker-wrap">
         <div class="ticker-fade-l" aria-hidden="true"></div>
@@ -2434,7 +2420,7 @@
               <span class="co-name">El Corte Inglés</span>
               <span class="co-sub">Retail · Madrid</span>
             </div>
-            <span class="co-badge co-badge--current" data-i18n="companies.current">Current</span>
+            <span class="co-badge co-badge--current">Actual</span>
           </div>
 
           <div class="co-item" data-url="https://www.knowmadmood.com/es">
@@ -2446,7 +2432,7 @@
               <span class="co-name">Knowmadmood</span>
               <span class="co-sub">Tech Consulting · Madrid</span>
             </div>
-            <span class="co-badge co-badge--current" data-i18n="companies.current">Current</span>
+            <span class="co-badge co-badge--current">Actual</span>
           </div>
 
           <div class="co-item" data-url="https://www.jumbotours.com">
@@ -2458,7 +2444,7 @@
               <span class="co-name">Jumbotours</span>
               <span class="co-sub">Travel · Spain</span>
             </div>
-            <span class="co-badge co-badge--past" data-i18n="companies.past">Past</span>
+            <span class="co-badge co-badge--past">Pasado</span>
           </div>
 
           <div class="co-item" data-url="https://siigroup-spain.com/">
@@ -2468,9 +2454,9 @@
             </div>
             <div class="co-text">
               <span class="co-name">Concatel</span>
-              <span class="co-sub" data-i18n="companies.concatel.sub">IT Consulting · Spain</span>
+              <span class="co-sub">IT Consulting · Spain</span>
             </div>
-            <span class="co-badge co-badge--past" data-i18n="companies.past">Past</span>
+            <span class="co-badge co-badge--past">Pasado</span>
           </div>
 
           <div class="co-item" data-url="https://www.btravel.com">
@@ -2480,9 +2466,9 @@
             </div>
             <div class="co-text">
               <span class="co-name">Avoris</span>
-              <span class="co-sub" data-i18n="companies.avoris.sub">Travel · Barceloviajes</span>
+              <span class="co-sub">Travel · Barceloviajes</span>
             </div>
-            <span class="co-badge co-badge--past" data-i18n="companies.past">Past</span>
+            <span class="co-badge co-badge--past">Pasado</span>
           </div>
 
           <div class="co-item" data-url="https://ejuniper.com/es/">
@@ -2492,9 +2478,9 @@
             </div>
             <div class="co-text">
               <span class="co-name">Juniper</span>
-              <span class="co-sub" data-i18n="companies.juniper.sub">Travel Tech · Spain</span>
+              <span class="co-sub">Travel Tech · Spain</span>
             </div>
-            <span class="co-badge co-badge--past" data-i18n="companies.past">Past</span>
+            <span class="co-badge co-badge--past">Pasado</span>
           </div>
 
           <div class="co-item" data-url="https://www.banesco.com">
@@ -2506,7 +2492,7 @@
               <span class="co-name">Banesco</span>
               <span class="co-sub">Banking · Venezuela</span>
             </div>
-            <span class="co-badge co-badge--past" data-i18n="companies.past">Past</span>
+            <span class="co-badge co-badge--past">Pasado</span>
           </div>
 
           <div class="co-item" data-url="https://tcs.com.ve">
@@ -2518,7 +2504,7 @@
               <span class="co-name">TCS</span>
               <span class="co-sub">IT Services · Venezuela</span>
             </div>
-            <span class="co-badge co-badge--past" data-i18n="companies.past">Past</span>
+            <span class="co-badge co-badge--past">Pasado</span>
           </div>
 
           <div class="co-item" data-url="http://www.movilnet.com.ve/sitio/">
@@ -2530,7 +2516,7 @@
               <span class="co-name">Movilnet</span>
               <span class="co-sub">Telecoms · Venezuela</span>
             </div>
-            <span class="co-badge co-badge--past" data-i18n="companies.past">Past</span>
+            <span class="co-badge co-badge--past">Pasado</span>
           </div>
 
           <!-- ITEMS SET 2 (seamless loop duplicate) -->
@@ -2543,7 +2529,7 @@
               <span class="co-name">El Corte Inglés</span>
               <span class="co-sub">Retail · Madrid</span>
             </div>
-            <span class="co-badge co-badge--current" data-i18n="companies.current">Current</span>
+            <span class="co-badge co-badge--current">Actual</span>
           </div>
 
           <div class="co-item" aria-hidden="true" data-url="https://www.knowmadmood.com/es">
@@ -2555,7 +2541,7 @@
               <span class="co-name">Knowmadmood</span>
               <span class="co-sub">Tech Consulting · Madrid</span>
             </div>
-            <span class="co-badge co-badge--current" data-i18n="companies.current">Current</span>
+            <span class="co-badge co-badge--current">Actual</span>
           </div>
 
           <div class="co-item" aria-hidden="true" data-url="https://www.jumbotours.com">
@@ -2567,7 +2553,7 @@
               <span class="co-name">Jumbotours</span>
               <span class="co-sub">Travel · Spain</span>
             </div>
-            <span class="co-badge co-badge--past" data-i18n="companies.past">Past</span>
+            <span class="co-badge co-badge--past">Pasado</span>
           </div>
 
           <div class="co-item" aria-hidden="true" data-url="https://siigroup-spain.com/">
@@ -2577,9 +2563,9 @@
             </div>
             <div class="co-text">
               <span class="co-name">Concatel</span>
-              <span class="co-sub" data-i18n="companies.concatel.sub">IT Consulting · Spain</span>
+              <span class="co-sub">IT Consulting · Spain</span>
             </div>
-            <span class="co-badge co-badge--past" data-i18n="companies.past">Past</span>
+            <span class="co-badge co-badge--past">Pasado</span>
           </div>
 
           <div class="co-item" aria-hidden="true" data-url="https://www.btravel.com">
@@ -2589,9 +2575,9 @@
             </div>
             <div class="co-text">
               <span class="co-name">Avoris</span>
-              <span class="co-sub" data-i18n="companies.avoris.sub">Travel · Barceloviajes</span>
+              <span class="co-sub">Travel · Barceloviajes</span>
             </div>
-            <span class="co-badge co-badge--past" data-i18n="companies.past">Past</span>
+            <span class="co-badge co-badge--past">Pasado</span>
           </div>
 
           <div class="co-item" aria-hidden="true" data-url="https://ejuniper.com/es/">
@@ -2601,9 +2587,9 @@
             </div>
             <div class="co-text">
               <span class="co-name">Juniper</span>
-              <span class="co-sub" data-i18n="companies.juniper.sub">Travel Tech · Spain</span>
+              <span class="co-sub">Travel Tech · Spain</span>
             </div>
-            <span class="co-badge co-badge--past" data-i18n="companies.past">Past</span>
+            <span class="co-badge co-badge--past">Pasado</span>
           </div>
 
           <div class="co-item" aria-hidden="true" data-url="https://www.banesco.com">
@@ -2615,7 +2601,7 @@
               <span class="co-name">Banesco</span>
               <span class="co-sub">Banking · Venezuela</span>
             </div>
-            <span class="co-badge co-badge--past" data-i18n="companies.past">Past</span>
+            <span class="co-badge co-badge--past">Pasado</span>
           </div>
 
           <div class="co-item" aria-hidden="true" data-url="https://tcs.com.ve">
@@ -2627,7 +2613,7 @@
               <span class="co-name">TCS</span>
               <span class="co-sub">IT Services · Venezuela</span>
             </div>
-            <span class="co-badge co-badge--past" data-i18n="companies.past">Past</span>
+            <span class="co-badge co-badge--past">Pasado</span>
           </div>
 
           <div class="co-item" aria-hidden="true" data-url="http://www.movilnet.com.ve/sitio/">
@@ -2639,7 +2625,7 @@
               <span class="co-name">Movilnet</span>
               <span class="co-sub">Telecoms · Venezuela</span>
             </div>
-            <span class="co-badge co-badge--past" data-i18n="companies.past">Past</span>
+            <span class="co-badge co-badge--past">Pasado</span>
           </div>
 
         </div><!-- /.ticker-inner -->
@@ -2648,7 +2634,7 @@
 
     <!-- STACK -->
     <section id="stack">
-      <p class="section-label" data-i18n="stack.label">Stack</p>
+      <p class="section-label">Stack</p>
       <div class="stack-grid">
         <div class="stack-item">
           <span class="stack-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h14l-1.5 10a2 2 0 0 1-2 1H8.5a2 2 0 0 1-2-1z"/><path d="M19 11h2a2 2 0 0 1 0 4h-2"/><path d="M9 5c0-1 1-2 1-3"/><path d="M13 5c0-1 1-2 1-3"/></svg></span>
@@ -2701,13 +2687,13 @@
     <section id="audit">
       <div class="audit-inner">
         <div class="audit-header">
-          <p class="section-label" data-i18n="audit.label">Free audit</p>
-          <h3><span data-i18n="audit.h1">Tell me about</span><br /><span data-i18n="audit.h2">your project</span></h3>
-          <p data-i18n="audit.sub">I'll analyze your current situation and come back with 3 concrete automations you can implement right now.</p>
+          <p class="section-label">Auditoría gratuita</p>
+          <h3><span>Cuéntame tu</span><br /><span>proyecto</span></h3>
+          <p>Analizaré tu situación actual y te daré 3 automatizaciones concretas que puedes implementar ahora mismo.</p>
           <div class="audit-perks">
-            <span class="audit-perk" data-i18n="audit.perk1">No commitment</span>
-            <span class="audit-perk" data-i18n="audit.perk2">Response in 48h</span>
-            <span class="audit-perk" data-i18n="audit.perk3">Real analysis, not a sales pitch</span>
+            <span class="audit-perk">Sin compromiso</span>
+            <span class="audit-perk">Respuesta en 48h</span>
+            <span class="audit-perk">Análisis real, no un pitch de ventas</span>
           </div>
         </div>
 
@@ -2716,86 +2702,86 @@
           <div class="audit-progress">
             <div class="audit-prog-step active" id="prog-1">
               <div class="audit-prog-num">1</div>
-              <span data-i18n="audit.prog1">About you</span>
+              <span>Sobre ti</span>
             </div>
             <div class="audit-prog-line"></div>
             <div class="audit-prog-step" id="prog-2">
               <div class="audit-prog-num">2</div>
-              <span data-i18n="audit.prog2">Your project</span>
+              <span>Tu proyecto</span>
             </div>
           </div>
 
           <!-- STEP 1 -->
           <div class="audit-step active" id="audit-step-1">
-            <p class="audit-step-title" data-i18n="audit.s1.title">Who are you?</p>
+            <p class="audit-step-title">¿Quién eres?</p>
             <div class="audit-fields">
               <div>
-                <label class="audit-label" data-i18n="audit.f.name">Name *</label>
-                <input class="audit-input" id="a-name" type="text" data-i18n-ph="audit.ph.name" placeholder="Nombre completo" required />
+                <label class="audit-label">Nombre *</label>
+                <input class="audit-input" id="a-name" type="text" placeholder="Nombre completo" required />
               </div>
               <div>
-                <label class="audit-label" data-i18n="audit.f.email">Email *</label>
-                <input class="audit-input" id="a-email" type="email" data-i18n-ph="audit.ph.email" placeholder="tu@empresa.com" required />
+                <label class="audit-label">Email *</label>
+                <input class="audit-input" id="a-email" type="email" placeholder="tu@empresa.com" required />
               </div>
               <div>
-                <label class="audit-label" data-i18n="audit.f.company">Company / Project</label>
-                <input class="audit-input" id="a-company" type="text" data-i18n-ph="audit.ph.company" placeholder="Nombre de empresa o proyecto" />
+                <label class="audit-label">Empresa / Proyecto</label>
+                <input class="audit-input" id="a-company" type="text" placeholder="Nombre de empresa o proyecto" />
               </div>
               <div>
-                <label class="audit-label" data-i18n="audit.f.web">Website</label>
+                <label class="audit-label">Sitio web</label>
                 <input class="audit-input" id="a-web" type="url" placeholder="https://" />
               </div>
             </div>
             <div class="audit-form-nav">
               <span></span>
-              <button class="audit-btn-next" onclick="auditNext()" data-i18n="audit.next">Continue →</button>
+              <button class="audit-btn-next" onclick="auditNext()">Continuar →</button>
             </div>
           </div>
 
           <!-- STEP 2 -->
           <div class="audit-step" id="audit-step-2">
-            <p class="audit-step-title" data-i18n="audit.s2.title">Your project</p>
+            <p class="audit-step-title">Tu proyecto</p>
             <div class="audit-fields">
               <div class="audit-field-full">
-                <label class="audit-label" data-i18n="audit.f.type">Type of business</label>
+                <label class="audit-label">Tipo de negocio</label>
                 <select class="audit-select" id="a-type">
-                  <option value="" data-i18n="audit.type.placeholder">Select one…</option>
-                  <option value="ecommerce" data-i18n="audit.type.ecom">E-commerce / Online store</option>
-                  <option value="services" data-i18n="audit.type.svc">Professional services</option>
-                  <option value="saas" data-i18n="audit.type.saas">SaaS / Software product</option>
-                  <option value="startup" data-i18n="audit.type.startup">Startup</option>
-                  <option value="agency" data-i18n="audit.type.agency">Agency</option>
-                  <option value="other" data-i18n="audit.type.other">Other</option>
+                  <option value="">Selecciona uno…</option>
+                  <option value="ecommerce">E-commerce / Tienda online</option>
+                  <option value="services">Servicios profesionales</option>
+                  <option value="saas">SaaS / Producto software</option>
+                  <option value="startup">Startup</option>
+                  <option value="agency">Agencia</option>
+                  <option value="other">Otro</option>
                 </select>
               </div>
               <div class="audit-field-full">
-                <label class="audit-label" data-i18n="audit.f.needs">What do you want to improve? <span style="color:var(--muted);font-weight:400;text-transform:none;letter-spacing:0">(select all that apply)</span></label>
+                <label class="audit-label">¿Qué quieres mejorar?</label>
                 <div class="audit-chips" id="audit-chips">
-                  <span class="audit-chip" data-val="automate" data-i18n="audit.chip.automate" onclick="auditChip(this)">Automate repetitive tasks</span>
-                  <span class="audit-chip" data-val="ai-support" data-i18n="audit.chip.ai" onclick="auditChip(this)">AI customer support</span>
-                  <span class="audit-chip" data-val="integrations" data-i18n="audit.chip.int" onclick="auditChip(this)">Tool integrations</span>
-                  <span class="audit-chip" data-val="backend" data-i18n="audit.chip.back" onclick="auditChip(this)">Backend / APIs</span>
-                  <span class="audit-chip" data-val="web-app" data-i18n="audit.chip.web" onclick="auditChip(this)">Web or mobile app</span>
-                  <span class="audit-chip" data-val="architecture" data-i18n="audit.chip.arch" onclick="auditChip(this)">Tech architecture</span>
-                  <span class="audit-chip" data-val="data" data-i18n="audit.chip.data" onclick="auditChip(this)">Data & reporting</span>
+                  <span class="audit-chip" data-val="automate" onclick="auditChip(this)">Automatizar tareas repetitivas</span>
+                  <span class="audit-chip" data-val="ai-support" onclick="auditChip(this)">Atención al cliente con IA</span>
+                  <span class="audit-chip" data-val="integrations" onclick="auditChip(this)">Integraciones entre herramientas</span>
+                  <span class="audit-chip" data-val="backend" onclick="auditChip(this)">Backend / APIs</span>
+                  <span class="audit-chip" data-val="web-app" onclick="auditChip(this)">App web o móvil</span>
+                  <span class="audit-chip" data-val="architecture" onclick="auditChip(this)">Arquitectura técnica</span>
+                  <span class="audit-chip" data-val="data" onclick="auditChip(this)">Datos e informes</span>
                 </div>
               </div>
               <div class="audit-field-full">
-                <label class="audit-label" data-i18n="audit.f.desc">Tell me your situation *</label>
-                <textarea class="audit-textarea" id="a-desc" data-i18n-ph="audit.ph.desc" placeholder="Cuéntame brevemente qué haces, qué procesos son más lentos o repetitivos, y qué te gustaría que funcionase solo." required></textarea>
+                <label class="audit-label">Cuéntame tu situación *</label>
+                <textarea class="audit-textarea" id="a-desc" placeholder="Cuéntame brevemente qué haces, qué procesos son más lentos o repetitivos, y qué te gustaría que funcionase solo." required></textarea>
               </div>
             </div>
             <div class="audit-form-nav">
-              <button class="audit-btn-back" onclick="auditBack()" data-i18n="audit.back">← Back</button>
-              <button class="audit-btn-submit" id="audit-submit" onclick="auditSubmit()" data-i18n="audit.submit">Send & request audit →</button>
+              <button class="audit-btn-back" onclick="auditBack()">← Volver</button>
+              <button class="audit-btn-submit" id="audit-submit" onclick="auditSubmit()">Enviar y solicitar auditoría →</button>
             </div>
           </div>
 
           <!-- SUCCESS -->
           <div class="audit-success" id="audit-success">
             <div class="audit-success-icon">✅</div>
-            <h4 data-i18n="audit.ok.title">Request received!</h4>
-            <p data-i18n="audit.ok.sub">I'll review your project and send you a personalised analysis within 48 hours. Check your inbox — and your spam just in case.</p>
+            <h4>¡Solicitud recibida!</h4>
+            <p>Revisaré tu proyecto y te enviaré un análisis personalizado en 48 horas. Revisa tu bandeja de entrada, y el spam por si acaso.</p>
           </div>
         </div>
       </div>
@@ -2804,12 +2790,12 @@
     <!-- CONTACT -->
     <section id="contact">
       <div class="contact-inner">
-        <p class="section-label" data-i18n="contact.label">Let's build something</p>
+        <p class="section-label">Construyamos algo</p>
         <h3>
-          <span data-i18n="contact.h1">Have a project</span><br />
-          <span data-i18n="contact.h2">in mind?</span>
+          <span>¿Tienes un proyecto</span><br />
+          <span>en mente?</span>
         </h3>
-        <p data-i18n="contact.sub">Let's build something together.</p>
+        <p>Construyamos algo juntos.</p>
         <a href="mailto:jergesbello@roboteam.es" class="cta-button">jergesbello@roboteam.es</a>
         <a href="https://www.linkedin.com/in/jerges-bello" target="_blank" rel="noopener" class="cta-button" style="margin-top:.75rem;background:none;border-color:#0a66c2;color:#0a66c2;">LinkedIn ↗</a>
       </div>
@@ -2818,7 +2804,7 @@
   </main>
 
   <footer>
-    <span data-i18n="footer.copy">© 2026 Jerges Bello</span>
+    <span>© 2026 Jerges Bello</span>
     <div class="footer-links">
       <a href="https://github.com/jerges" target="_blank" rel="noopener">GitHub</a>
       <a href="https://www.linkedin.com/in/jerges-bello" target="_blank" rel="noopener">LinkedIn</a>
@@ -2827,334 +2813,6 @@
   </footer>
 
   <script>
-    const translations = {
-      en: {
-        'nav.cta':           'Get in touch',
-        'hero.badge':        'Available for projects',
-        'hero.role':         'Software Architect & AI Builder',
-        'hero.h1a':          'Your idea,',
-        'hero.h1b':          'in production.',
-        'hero.sub':          'Backend systems, AI agents and automation tools — from idea to production.',
-        'hero.sub-short':    'Your idea, in production.',
-        'hero.scroll':       'See my work ↓',
-        'chip.webs':         'Webs',
-        'chip.apps':         'Apps',
-        'chip.mobile':       'Mobile',
-        'chip.ai':           'AI Agents',
-        'chip.automation':   'Automation',
-        'companies.label':        "Companies I've worked with",
-        'companies.current':      'Current',
-        'companies.past':         'Past',
-        'companies.avoris.sub':   'Travel · Barceloviajes',
-        'companies.concatel.sub': 'IT Consulting · Spain',
-        'companies.juniper.sub':  'Travel Tech · Spain',
-        'builds.label':      'What I build',
-        'builds.webs.title': 'Webs',
-        'builds.webs.desc':  'Landing pages that convert, corporate sites that build trust and product webs that sell — pixel-perfect design with blazing-fast performance.',
-        'builds.apps.title': 'Apps',
-        'builds.apps.desc':  'E-commerce platforms, backoffice tools and custom APIs — full-stack products engineered to scale from day one.',
-        'builds.ai.title':   'AI Agents',
-        'builds.ai.desc':    '9 specialized agents — from secretary to trader — running your business around the clock. They respond, execute and automate via Telegram, WhatsApp and Slack. You sleep, they work.',
-        'builds.ai.p1':      'agents in production',
-        'builds.ai.p2':      'Running 24/7',
-        'builds.ai.p3':      'Bedrock · Spring AI · RAG',
-        'builds.auto.title': 'Automation',
-        'builds.auto.desc':  'Kafka-powered pipelines, webhook integrations and smart workflows that kill repetition — so your business runs itself.',
-        'builds.mobile.title': 'Mobile',
-        'builds.mobile.desc':  'Native-quality iOS and Android apps built with React Native — one codebase, two platforms, shipped fast. From idea to the App Store and Google Play.',
-        'builds.arch.title': 'Architecture',
-        'builds.arch.desc':  'Designing systems that don\'t fall over since 2008. CQRS, event sourcing, microservices — built for the teams at El Corte Inglés, Barceló and JumboTours, now available for you.',
-        'services.label':     'Services',
-        'svc.arch.title':    'Architecture & Consulting',
-        'svc.arch.desc':     'Technical review and system design for teams that need to scale — without accumulating debt.',
-        'svc.arch.i1':       'Audit of your current tech stack',
-        'svc.arch.i2':       'Microservice and cloud architecture design',
-        'svc.arch.i3':       'Technical documentation and roadmap',
-        'svc.arch.i4':       'Weekly sessions + async support',
-        'svc.arch.ideal':    'Ideal for: CTOs · Tech leads · Scaling teams',
-        'svc.ai.title':      'AI Agents & Automation',
-        'svc.ai.desc':       'Custom AI agents trained on your business — working for you 24/7 via Telegram, WhatsApp and Slack.',
-        'svc.ai.i1':         'Custom agents for your workflow',
-        'svc.ai.i2':         'Integration with Telegram, WhatsApp, Slack',
-        'svc.ai.i3':         'Automation of repetitive processes',
-        'svc.ai.i4':         'Trained on your documents and data',
-        'svc.ai.ideal':      'Ideal for: Businesses that want to scale without hiring',
-        'svc.build.title':   'Full Product Development',
-        'svc.build.desc':    'From idea to production — backend, APIs, mobile or web. One engineer who sees the whole picture.',
-        'svc.build.i1':      'Full backend: API, database, infra',
-        'svc.build.i2':      'Web, mobile (iOS + Android) or both',
-        'svc.build.i3':      'Deploy to production with CI/CD',
-        'svc.build.i4':      'External integrations and third-party APIs',
-        'svc.build.ideal':   'Ideal for: Founders · Startups · New products',
-        'svc.cta':           "Let's talk →",
-        'work.label':        'My products',
-        'work.sub':          'Personal products I built and run alongside my professional work — my code, my servers, my vision.',
-        'work.badge.founder':'Founder',
-        'work.badge.app':    'Desktop app',
-        'jabzip.desc':       'File compression that goes well past ZIP. Its own .jab format turned a real 97 MB folder into a single 17 MB file — 82% smaller, below 7-Zip at its maximum — and a password hides the contents and even the file names, without ever leaving your computer. It still opens the .zip, .7z, .rar and .tar files people send you. Free for personal use on macOS and Linux, with a browser version that installs nothing and a jab command line for servers and automated backups.',
-        'jabzip.f1':         'Own .jab format',
-        'jabzip.f2':         'Encrypted file names',
-        'jabzip.f3':         'Opens ZIP · 7z · RAR · TAR',
-        'jabzip.f4':         'Fast mode 9× quicker than ZIP',
-        'jabzip.f5':         'Everything runs on your machine',
-        'jabzip.f6':         'Browser version, no install',
-        'jabzip.f7':         'Integrity check on every archive',
-        'jabzip.f8':         'Free for personal use',
-        'roboteam.desc':     'Your team of AI agents working for you 24/7. 9 specialized agents — from secretary to trader — automating your business via Telegram, WhatsApp and Slack.',
-        'cli.desc':          'Terminal client for the RoboTeam AI agents. Real-time streaming, file editing with diff preview, background tasks and AI-powered git commits — all from the shell.',
-        'cli.f1':            'Interactive REPL',
-        'cli.f2':            'File editing + diff preview',
-        'cli.f3':            'Background tasks (&)',
-        'cli.f4':            'AI commit generator',
-        'cli.f5':            'Code review via pipe',
-        'cli.f6':            '10 specialized agents',
-        'cli.f7':            'Context compression',
-        'cli.f8':            'Permission system',
-        'dentis.desc':       'Multi-tenant SaaS for dental clinic management. 9 hexagonal Maven modules — scheduling, digital clinical records with interactive odontogram, billing, document management and an AI clinical assistant. RAG over clinic documents powered by Amazon Bedrock Nova Pro, with real-time PubMed search, drug interaction checks (RxNorm), ICD-10 lookup and dosage calculation — streamed live via SSE.',
-        'stat.years':        '(since 2008)',
-        'stat.years.unit':   'years',
-        'stat.products':     'live products',
-        'stat.agents':       'AI agents active',
-        'stat.companies':    'enterprise teams led',
-        'process.label':     'How I work',
-        'process.s1.title':  'Listen',
-        'process.s1.desc':   'I start by understanding the real problem, not just the brief. Most software fails because it solves the wrong thing.',
-        'process.s2.title':  'Architect',
-        'process.s2.desc':   'Before a single line of code, I design the system. Tech choices, data flow, integrations — mapped before they become technical debt.',
-        'process.s3.title':  'Ship',
-        'process.s3.desc':   'Fast iterations, real feedback. I deploy early and often. "In production" isn\'t the finish line — it\'s where the real work starts.',
-        'process.s4.title':  'Code clean',
-        'process.s4.desc':   'Every project follows Clean Code and SOLID principles — descriptive names, single-responsibility functions, decoupled layers. Code the next developer can read in seconds.',
-        'card.label':        'Business card',
-        'card.front':        'Front',
-        'card.back':         'Back',
-        'about.label':       'About',
-        'about.h1':          'Since 2008,',
-        'about.h2':          'shipping products.',
-        'about.p1':          'Across companies like El Corte Inglés, Knowmadmood, JumboTours, Concatel, Avoris, Juniper, Banesco, TCS and Movilnet — designing microservice architectures, event-driven systems with Kafka and cloud infrastructure on AWS and Azure. Currently working at Knowmadmood and El Corte Inglés.',
-        'about.p2':          'Alongside that, I build my own products. Roboteam, Dentis, jabzip and Adakadavra — built from scratch, 100% my code, running on my servers. Same rigour as enterprise, applied to problems I care about.',
-        'about.p3':          'Based in Spain. Available for projects worldwide. I work fast, communicate clearly, and ship things that work.',
-        'stack.label':       'Stack',
-        'contact.label':     "Let's build something",
-        'contact.h1':        'Have a project',
-        'contact.h2':        'in mind?',
-        'contact.sub':       "Let's build something together.",
-        'audit.label':       'Free audit',
-        'audit.h1':          'Tell me about',
-        'audit.h2':          'your project',
-        'audit.sub':         "I'll analyze your current situation and come back with 3 concrete automations you can implement right now.",
-        'audit.perk1':       'No commitment',
-        'audit.perk2':       'Response in 48h',
-        'audit.perk3':       'Real analysis, not a sales pitch',
-        'audit.prog1':       'About you',
-        'audit.prog2':       'Your project',
-        'audit.s1.title':    'Who are you?',
-        'audit.f.name':      'Name *',
-        'audit.ph.name':     'Full name',
-        'audit.f.email':     'Email *',
-        'audit.ph.email':    'you@company.com',
-        'audit.f.company':   'Company / Project',
-        'audit.ph.company':  'Company or project name',
-        'audit.f.web':       'Website',
-        'audit.next':        'Continue →',
-        'audit.s2.title':    'Your project',
-        'audit.f.type':      'Type of business',
-        'audit.type.placeholder': 'Select one…',
-        'audit.type.ecom':   'E-commerce / Online store',
-        'audit.type.svc':    'Professional services',
-        'audit.type.saas':   'SaaS / Software product',
-        'audit.type.startup':'Startup',
-        'audit.type.agency': 'Agency',
-        'audit.type.other':  'Other',
-        'audit.f.needs':     'What do you want to improve?',
-        'audit.chip.automate':'Automate repetitive tasks',
-        'audit.chip.ai':     'AI customer support',
-        'audit.chip.int':    'Tool integrations',
-        'audit.chip.back':   'Backend / APIs',
-        'audit.chip.web':    'Web or mobile app',
-        'audit.chip.arch':   'Tech architecture',
-        'audit.chip.data':   'Data & reporting',
-        'audit.f.desc':      'Tell me your situation *',
-        'audit.ph.desc':     'Tell me briefly what you do, which processes are slowest or most repetitive, and what you would like to run on autopilot.',
-        'audit.back':        '← Back',
-        'audit.submit':      'Send & request audit →',
-        'audit.ok.title':    'Request received!',
-        'audit.ok.sub':      "I'll review your project and send you a personalised analysis within 48 hours. Check your inbox — and your spam just in case.",
-        'footer.copy':       '© 2026 Jerges Bello',
-      },
-      es: {
-        'nav.cta':           'Hablemos',
-        'hero.badge':        'Disponible para proyectos',
-        'hero.role':         'Arquitecto de Software & AI Builder',
-        'hero.h1a':          'Tu idea,',
-        'hero.h1b':          'en producción.',
-        'hero.sub':          'Sistemas backend, agentes IA y herramientas de automatización — de la idea a producción.',
-        'hero.sub-short':    'Tu idea, en producción.',
-        'hero.scroll':       'Ver mi trabajo ↓',
-        'chip.webs':         'Webs',
-        'chip.apps':         'Apps',
-        'chip.mobile':       'Mobile',
-        'chip.ai':           'Agentes IA',
-        'chip.automation':   'Automatización',
-        'companies.label':        'Empresas en las que he trabajado',
-        'companies.current':      'Actual',
-        'companies.past':         'Pasado',
-        'companies.avoris.sub':   'Travel · Barceloviajes',
-        'companies.concatel.sub': 'IT Consulting · Spain',
-        'companies.juniper.sub':  'Travel Tech · Spain',
-        'builds.label':      'Qué construyo',
-        'builds.webs.title': 'Webs',
-        'builds.webs.desc':  'Landing pages que convierten, webs corporativas que generan confianza y webs de producto que venden — diseño perfecto al píxel con rendimiento extremo.',
-        'builds.apps.title': 'Apps',
-        'builds.apps.desc':  'Plataformas de e-commerce, herramientas de backoffice y APIs a medida — productos full-stack diseñados para escalar desde el primer día.',
-        'builds.ai.title':   'Agentes IA',
-        'builds.ai.desc':    '9 agentes especializados — de secretaria a trader — trabajando por tu negocio sin parar. Responden, ejecutan y automatizan por Telegram, WhatsApp y Slack. Tú descansas, ellos trabajan.',
-        'builds.ai.p1':      'agentes en producción',
-        'builds.ai.p2':      'Funcionando 24/7',
-        'builds.ai.p3':      'Bedrock · Spring AI · RAG',
-        'builds.auto.title': 'Automatización',
-        'builds.auto.desc':  'Pipelines con Kafka, integraciones por webhooks y flujos inteligentes que eliminan la repetición — para que tu negocio funcione solo.',
-        'builds.mobile.title': 'Mobile',
-        'builds.mobile.desc':  'Apps iOS y Android con calidad nativa usando React Native — una sola base de código, dos plataformas, entregadas rápido. De la idea a la App Store y Google Play.',
-        'builds.arch.title': 'Arquitectura',
-        'builds.arch.desc':  'Diseñando sistemas que no caen desde 2008. CQRS, event sourcing, microservicios — construidos para los equipos de El Corte Inglés, Barceló y JumboTours, ahora disponibles para ti.',
-        'services.label':     'Servicios',
-        'svc.arch.title':    'Arquitectura & Consultoría',
-        'svc.arch.desc':     'Revisión técnica y diseño de sistemas para equipos que necesitan escalar sin acumular deuda técnica.',
-        'svc.arch.i1':       'Auditoría de tu stack tecnológico actual',
-        'svc.arch.i2':       'Diseño de arquitectura de microservicios y cloud',
-        'svc.arch.i3':       'Documentación técnica y roadmap',
-        'svc.arch.i4':       'Sesiones semanales + soporte asíncrono',
-        'svc.arch.ideal':    'Ideal para: CTOs · Tech leads · Equipos en crecimiento',
-        'svc.ai.title':      'Agentes IA & Automatización',
-        'svc.ai.desc':       'Agentes IA personalizados entrenados con tu negocio — trabajando por ti 24/7 por Telegram, WhatsApp y Slack.',
-        'svc.ai.i1':         'Agentes a medida para tu flujo de trabajo',
-        'svc.ai.i2':         'Integración con Telegram, WhatsApp, Slack',
-        'svc.ai.i3':         'Automatización de procesos repetitivos',
-        'svc.ai.i4':         'Entrenados con tus documentos y datos',
-        'svc.ai.ideal':      'Ideal para: Empresas que quieren escalar sin contratar',
-        'svc.build.title':   'Desarrollo de Producto Completo',
-        'svc.build.desc':    'De la idea a producción — backend, APIs, mobile o web. Un solo ingeniero que ve el cuadro completo.',
-        'svc.build.i1':      'Backend completo: API, base de datos, infraestructura',
-        'svc.build.i2':      'Web, mobile (iOS + Android) o ambos',
-        'svc.build.i3':      'Deploy a producción con CI/CD',
-        'svc.build.i4':      'Integraciones externas y APIs de terceros',
-        'svc.build.ideal':   'Ideal para: Founders · Startups · Nuevos productos',
-        'svc.cta':           'Hablemos →',
-        'work.label':        'Mis productos',
-        'work.sub':          'Productos personales que construyo y gestiono en paralelo a mi trabajo profesional — mi código, mis servidores, mi visión.',
-        'work.badge.founder':'Founder',
-        'work.badge.app':    'App de escritorio',
-        'jabzip.desc':       'Compresión de archivos que va bastante más allá del ZIP. Su formato propio .jab dejó una carpeta real de 97 MB en un único archivo de 17 MB —un 82 % menos, por debajo de 7-Zip al máximo— y con contraseña oculta el contenido y hasta los nombres de los ficheros, sin que esa contraseña salga nunca de tu ordenador. Sigue abriendo los .zip, .7z, .rar y .tar que te envían. Gratis para uso personal en macOS y Linux, con versión en el navegador sin instalar nada y una línea de comandos jab para servidores y copias automáticas.',
-        'jabzip.f1':         'Formato propio .jab',
-        'jabzip.f2':         'Oculta los nombres de los ficheros',
-        'jabzip.f3':         'Abre ZIP · 7z · RAR · TAR',
-        'jabzip.f4':         'Modo rápido 9× más veloz que ZIP',
-        'jabzip.f5':         'Todo ocurre en tu ordenador',
-        'jabzip.f6':         'Versión web, sin instalar nada',
-        'jabzip.f7':         'Comprobación de integridad al terminar',
-        'jabzip.f8':         'Gratis para uso personal',
-        'roboteam.desc':     'Tu equipo de agentes IA trabajando por ti las 24h. 9 agentes especializados — de secretaria a trader — automatizando tu negocio por Telegram, WhatsApp y Slack.',
-        'cli.desc':          'Cliente de terminal para los agentes IA de RoboTeam. Streaming en tiempo real, edición de archivos con vista previa de diff, tareas en segundo plano y commits generados por IA — todo desde la shell.',
-        'cli.f1':            'REPL interactivo',
-        'cli.f2':            'Edición de archivos + diff',
-        'cli.f3':            'Tareas en segundo plano (&)',
-        'cli.f4':            'Commits generados por IA',
-        'cli.f5':            'Code review por pipe',
-        'cli.f6':            '10 agentes especializados',
-        'cli.f7':            'Compresión de contexto',
-        'cli.f8':            'Sistema de permisos',
-        'dentis.desc':       'SaaS multi-tenant para gestión de clínicas dentales. 9 módulos Maven hexagonales — agenda, historia clínica digital con odontograma interactivo, facturación, gestión documental y asistente IA clínico. RAG sobre documentos de la clínica con Amazon Bedrock Nova Pro, búsqueda PubMed en tiempo real, validación de fármacos (RxNorm), ICD-10 y cálculo de dosis — todo en streaming SSE.',
-        'stat.years':        '(desde 2008)',
-        'stat.years.unit':   'años',
-        'stat.products':     'productos en producción',
-        'stat.agents':       'agentes IA activos',
-        'stat.companies':    'equipos enterprise liderados',
-        'process.label':     'Cómo trabajo',
-        'process.s1.title':  'Escucho',
-        'process.s1.desc':   'Empiezo entendiendo el problema real, no solo el brief. La mayoría del software falla porque resuelve lo equivocado.',
-        'process.s2.title':  'Diseño',
-        'process.s2.desc':   'Antes de una sola línea de código, diseño el sistema. Tecnología, flujo de datos, integraciones — todo mapeado antes de que se convierta en deuda técnica.',
-        'process.s3.title':  'Entrego',
-        'process.s3.desc':   'Iteraciones rápidas, feedback real. Despliego pronto y a menudo. "En producción" no es la meta — es donde empieza el trabajo de verdad.',
-        'process.s4.title':  'Código limpio',
-        'process.s4.desc':   'Cada proyecto sigue principios de Clean Code y SOLID — nombres descriptivos, funciones con una sola responsabilidad, capas desacopladas. Código que el siguiente desarrollador puede leer en segundos.',
-        'card.label':        'Tarjeta de visita',
-        'card.front':        'Anverso',
-        'card.back':         'Reverso',
-        'about.label':       'Sobre mí',
-        'about.h1':          'Desde 2008,',
-        'about.h2':          'creando productos.',
-        'about.p1':          'En empresas como El Corte Inglés, Knowmadmood, JumboTours, Concatel, Avoris, Juniper, Banesco, TCS y Movilnet — diseñando arquitecturas de microservicios, sistemas event-driven con Kafka e infraestructura cloud en AWS y Azure. Actualmente trabajando en Knowmadmood y El Corte Inglés.',
-        'about.p2':          'Además, construyo mis propios productos. Roboteam, Dentis, jabzip y Adakadavra — desde cero, 100% mi código, corriendo en mis servidores. El mismo rigor que en enterprise, aplicado a problemas que me importan.',
-        'about.p3':          'Basado en España. Disponible para proyectos en todo el mundo. Trabajo rápido, me comunico con claridad y entrego cosas que funcionan.',
-        'stack.label':       'Stack',
-        'contact.label':     'Construyamos algo',
-        'contact.h1':        '¿Tienes un proyecto',
-        'contact.h2':        'en mente?',
-        'contact.sub':       'Construyamos algo juntos.',
-        'audit.label':       'Auditoría gratuita',
-        'audit.h1':          'Cuéntame tu',
-        'audit.h2':          'proyecto',
-        'audit.sub':         'Analizaré tu situación actual y te daré 3 automatizaciones concretas que puedes implementar ahora mismo.',
-        'audit.perk1':       'Sin compromiso',
-        'audit.perk2':       'Respuesta en 48h',
-        'audit.perk3':       'Análisis real, no un pitch de ventas',
-        'audit.prog1':       'Sobre ti',
-        'audit.prog2':       'Tu proyecto',
-        'audit.s1.title':    '¿Quién eres?',
-        'audit.f.name':      'Nombre *',
-        'audit.ph.name':     'Nombre completo',
-        'audit.f.email':     'Email *',
-        'audit.ph.email':    'tu@empresa.com',
-        'audit.f.company':   'Empresa / Proyecto',
-        'audit.ph.company':  'Nombre de empresa o proyecto',
-        'audit.f.web':       'Sitio web',
-        'audit.next':        'Continuar →',
-        'audit.s2.title':    'Tu proyecto',
-        'audit.f.type':      'Tipo de negocio',
-        'audit.type.placeholder': 'Selecciona uno…',
-        'audit.type.ecom':   'E-commerce / Tienda online',
-        'audit.type.svc':    'Servicios profesionales',
-        'audit.type.saas':   'SaaS / Producto software',
-        'audit.type.startup':'Startup',
-        'audit.type.agency': 'Agencia',
-        'audit.type.other':  'Otro',
-        'audit.f.needs':     '¿Qué quieres mejorar?',
-        'audit.chip.automate':'Automatizar tareas repetitivas',
-        'audit.chip.ai':     'Atención al cliente con IA',
-        'audit.chip.int':    'Integraciones entre herramientas',
-        'audit.chip.back':   'Backend / APIs',
-        'audit.chip.web':    'App web o móvil',
-        'audit.chip.arch':   'Arquitectura técnica',
-        'audit.chip.data':   'Datos e informes',
-        'audit.f.desc':      'Cuéntame tu situación *',
-        'audit.ph.desc':     'Cuéntame brevemente qué haces, qué procesos son más lentos o repetitivos, y qué te gustaría que funcionase solo.',
-        'audit.back':        '← Volver',
-        'audit.submit':      'Enviar y solicitar auditoría →',
-        'audit.ok.title':    '¡Solicitud recibida!',
-        'audit.ok.sub':      'Revisaré tu proyecto y te enviaré un análisis personalizado en 48 horas. Revisa tu bandeja de entrada, y el spam por si acaso.',
-        'footer.copy':       '© 2026 Jerges Bello',
-      },
-    };
-
-    function setLanguage(lang) {
-      if (!translations[lang]) return;
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const key = el.dataset.i18n;
-        if (translations[lang][key] !== undefined) el.textContent = translations[lang][key];
-      });
-      document.querySelectorAll('[data-i18n-ph]').forEach(el => {
-        const key = el.dataset.i18nPh;
-        if (translations[lang][key] !== undefined) el.placeholder = translations[lang][key];
-      });
-      document.querySelectorAll('.lang-btn').forEach(btn => {
-        btn.classList.toggle('active', btn.dataset.lang === lang);
-      });
-      document.documentElement.lang = lang;
-      localStorage.setItem('lang', lang);
-    }
-
     function scaleCards() {
       ['front', 'back'].forEach(face => {
         const box    = document.getElementById('bc-' + face + '-box');
@@ -3221,14 +2879,6 @@
       }, { threshold: 0.5 });
       const statsEl = document.querySelector('.hero-stats');
       if (statsEl) statsObs.observe(statsEl);
-
-      document.querySelectorAll('.lang-btn').forEach(btn => {
-        btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
-      });
-
-      const saved   = localStorage.getItem('lang');
-      const browser = navigator.language?.toLowerCase().startsWith('es') ? 'es' : 'en';
-      setLanguage(saved || browser);
 
       scaleCards();
       window.addEventListener('resize', scaleCards);

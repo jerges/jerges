@@ -1,0 +1,3159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jerges Bello | Software Architect &amp; AI Agent Developer</title>
+  <meta name="description" content="Jerges Bello, software architect in Spain. I build backend systems, AI agents, automation, web and mobile apps, from idea to production, since 2008." />
+  <link rel="canonical" href="https://jerges.roboteam.es/en/" />
+  <link rel="alternate" hreflang="es" href="https://jerges.roboteam.es/" />
+  <link rel="alternate" hreflang="en" href="https://jerges.roboteam.es/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://jerges.roboteam.es/en/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://jerges.roboteam.es/en/" />
+  <meta property="og:site_name"   content="Jerges Bello" />
+  <meta property="og:title"       content="Jerges Bello | Software Architect &amp; AI Agent Developer" />
+  <meta property="og:description" content="Jerges Bello, software architect in Spain. I build backend systems, AI agents, automation, web and mobile apps, from idea to production, since 2008." />
+  <meta property="og:image"       content="https://jerges.roboteam.es/assets/og-preview.png" />
+  <meta property="og:image:width"  content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale"      content="en_US" />
+  <meta property="og:locale:alternate" content="es_ES" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="Jerges Bello | Software Architect &amp; AI Agent Developer" />
+  <meta name="twitter:description" content="Jerges Bello, software architect in Spain. I build backend systems, AI agents, automation, web and mobile apps, from idea to production, since 2008." />
+  <meta name="twitter:image"       content="https://jerges.roboteam.es/assets/og-preview.png" />
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jerges Bello",
+    "url": "https://jerges.roboteam.es",
+    "email": "jergesbello@roboteam.es",
+    "jobTitle": "Software Architect & AI Builder",
+    "description": "Jerges Bello, software architect in Spain. I build backend systems, AI agents, automation, web and mobile apps, from idea to production, since 2008.",
+    "image": "https://jerges.roboteam.es/assets/og-preview.png",
+    "sameAs": [
+      "https://github.com/jerges",
+      "https://www.linkedin.com/in/jerges-bello"
+    ],
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Roboteam",
+      "url": "https://roboteam.es"
+    },
+    "knowsAbout": [
+      "Software Architecture",
+      "AI Agents",
+      "Backend Development",
+      "Microservices",
+      "Automation",
+      "React Native",
+      "Spring Boot",
+      "Kafka",
+      "AWS",
+      "Azure"
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="/assets/logo-mark.svg" type="image/svg+xml" />
+
+  <!-- Debe existir antes del marcado: los onerror de los logos disparan durante el parseo -->
+  <script>
+    function coLogoError(img) {
+      const fallback = img.dataset.fallback;
+      if (fallback) {
+        img.src = fallback;
+        img.removeAttribute('data-fallback');
+      } else {
+        img.style.display = 'none';
+      }
+    }
+  </script>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg: #080808;
+      --bg-card: #101010;
+      --fg: #ededed;
+      --muted: #555;
+      --muted-light: #888;
+      --border: #1e1e1e;
+      --border-hover: #333;
+      --accent-roboteam-a: #6366f1;
+      --accent-roboteam-b: #a855f7;
+      --accent-dentis-a: #10b981;
+      --accent-dentis-b: #06b6d4;
+      --accent-jabzip-a: #f59e0b;
+      --accent-jabzip-b: #ec4899;
+      --font: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: var(--font);
+      font-size: 1rem;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── NAV ─────────────────────────── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.25rem 2rem;
+      background: rgba(8,8,8,0.82);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: .65rem;
+      text-decoration: none;
+    }
+
+    .nav-logo svg { flex-shrink: 0; border-radius: 7px; }
+
+    .nav-name {
+      font-size: .9rem;
+      font-weight: 500;
+      letter-spacing: -.01em;
+      color: var(--fg);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+    }
+
+    .lang-switcher {
+      display: flex;
+      gap: 2px;
+      background: var(--border);
+      border-radius: 7px;
+      padding: 2px;
+    }
+
+    .lang-btn {
+      background: none;
+      border: none;
+      font-family: var(--font);
+      font-size: .75rem;
+      font-weight: 600;
+      letter-spacing: .05em;
+      line-height: normal;
+      text-decoration: none;
+      color: var(--muted-light);
+      padding: .3rem .6rem;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background .15s, color .15s;
+    }
+
+    .lang-btn.active { background: var(--bg-card); color: var(--fg); }
+    .lang-btn:hover:not(.active) { color: var(--fg); }
+
+    .nav-cta {
+      font-size: .85rem;
+      font-weight: 500;
+      color: var(--fg);
+      text-decoration: none;
+      padding: .45rem 1rem;
+      border: 1px solid var(--border-hover);
+      border-radius: 6px;
+      transition: border-color .2s, background .2s;
+    }
+
+    .nav-cta:hover { border-color: var(--fg); background: rgba(255,255,255,.05); }
+
+    /* ── HERO ───────────────────────── */
+    #hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 8rem 2rem 6rem;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .hero-logo { margin-bottom: 2rem; }
+
+    .hero-logo svg {
+      border-radius: 14px;
+      box-shadow: 0 0 40px rgba(99,102,241,.35);
+    }
+
+    .available-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      font-size: .8rem;
+      font-weight: 500;
+      color: var(--muted-light);
+      border: 1px solid var(--border-hover);
+      padding: .35rem .85rem;
+      border-radius: 100px;
+      margin-bottom: 2.5rem;
+      width: fit-content;
+    }
+
+    .dot {
+      width: 7px; height: 7px;
+      background: #22c55e;
+      border-radius: 50%;
+      animation: pulse 2.5s infinite;
+    }
+
+    @keyframes pulse {
+      0%,100% { opacity:1; }
+      50% { opacity:.4; }
+    }
+
+    /* ── HERO BRAND NAME ────────────── */
+    .hero-brand { margin-bottom: 2rem; font: inherit; }
+
+    .hero-brand-name {
+      font-size: clamp(5.5rem, 20vw, 13rem);
+      font-weight: 700;
+      letter-spacing: -.06em;
+      line-height: .88;
+      color: var(--fg);
+      display: inline-block;
+      position: relative;
+      white-space: nowrap;
+    }
+
+    /* ── NOMBRE: máscara + barrido + imán ──────
+       1. Una barra de acento cruza y va destapando el nombre.
+       2. Al descubrirse, una ola de luz recorre las letras.
+       3. A partir de ahí las letras se apartan del cursor, de forma permanente. */
+    .hn-clip { display: inline-block; clip-path: inset(0 100% 0 0); }
+
+    #hero-name.go .hn-clip {
+      animation: hn-reveal 1.05s cubic-bezier(.76, 0, .24, 1) 200ms forwards;
+    }
+
+    /* Al acabar hay que anular la animación además del recorte: su fill "forwards"
+       mantendría el inset y cortaría las letras en cuanto el imán las desplace. */
+    #hero-name.done .hn-clip { animation: none; clip-path: none; }
+
+    @keyframes hn-reveal { to { clip-path: inset(0 0 0 0); } }
+
+    .hn-bar {
+      position: absolute;
+      top: 6%; bottom: 20%;
+      width: 3px; left: 0;
+      opacity: 0;
+      border-radius: 2px;
+      background: linear-gradient(180deg, #6366f1, #a855f7);
+      box-shadow: 0 0 18px rgba(139, 92, 246, .75);
+      pointer-events: none;
+    }
+
+    #hero-name.go .hn-bar {
+      animation: hn-bar-sweep 1.05s cubic-bezier(.76, 0, .24, 1) 200ms forwards;
+    }
+
+    /* La barra se apaga antes de alcanzar la última letra y sale un poco más
+       allá del texto: si llega encendida hasta el 100% se superpone al borde
+       derecho de la "s" y, sobre el rosa del degradado, se lee como un trazo
+       blanco. */
+    @keyframes hn-bar-sweep {
+      0%   { opacity: 0; left: 0; }
+      5%   { opacity: 1; }
+      72%  { opacity: 1; }
+      100% { opacity: 0; left: calc(100% + 12px); }
+    }
+
+    /* El degradado se pinta en cada letra, no en el contenedor: background-clip:text
+       solo recorta contra el texto del propio elemento y aquí el texto vive en los
+       spans. JS reparte la porción que le toca a cada una. */
+    .hn-ch {
+      display: inline-block;
+      /* background-clip:text solo pinta dentro de la caja de relleno, y con
+         line-height .88 el descendente de la "g" queda fuera y no se dibuja.
+         El relleno agranda el área pintada; el margen negativo lo devuelve al
+         flujo, así la maquetación no cambia. */
+      padding: .22em 0 .3em;
+      margin: -.22em 0 -.3em;
+      background-image: linear-gradient(100deg,
+        var(--fg) 0%, var(--fg) 42%, #a5b4fc 62%, #a855f7 82%, #ec4899 100%);
+      background-repeat: no-repeat;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: transparent;
+      transition: transform .5s cubic-bezier(.16, 1, .3, 1);
+      will-change: transform;
+    }
+
+    #hero-name.sheen .hn-ch {
+      animation: hn-sheen 1.15s ease-out;
+      animation-delay: var(--i);
+    }
+
+    @keyframes hn-sheen {
+      0%, 100% { filter: brightness(1); }
+      45%      { filter: brightness(1.75) saturate(1.25); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hn-clip { clip-path: none; }
+      #hero-name.go .hn-clip,
+      #hero-name.go .hn-bar,
+      #hero-name.sheen .hn-ch { animation: none; }
+      .hn-bar { display: none; }
+      .hn-ch { transition: none; }
+    }
+
+    .hero-brand-sub {
+      font-size: .78rem;
+      font-weight: 600;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 1.9rem;
+      display: flex;
+      align-items: center;
+      gap: .7rem;
+    }
+
+    /* Trazo corto antes del subtítulo — separa del descendente de la "g" */
+    .hero-brand-sub::before {
+      content: '';
+      width: 26px;
+      height: 1px;
+      background: linear-gradient(90deg, #6366f1, transparent);
+      flex-shrink: 0;
+    }
+
+    .hero-tagline {
+      font-size: clamp(2rem, 5.5vw, 3.75rem);
+      font-weight: 700;
+      letter-spacing: -.04em;
+      line-height: 1.05;
+      margin-bottom: 1.75rem;
+    }
+
+    .gradient-text {
+      background: linear-gradient(135deg, #6366f1, #a855f7, #ec4899);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: hue-spin 8s linear infinite;
+    }
+
+    .hero-sub {
+      font-size: 1.2rem;
+      color: var(--muted-light);
+      max-width: 480px;
+      margin-bottom: 2.5rem;
+      font-weight: 400;
+      line-height: 1.7;
+    }
+
+    .hero-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .hero-chip {
+      --accent: #6366f1;
+      display: inline-flex;
+      align-items: center;
+      gap: .45rem;
+      font-size: .85rem;
+      font-weight: 500;
+      color: var(--fg);
+      padding: .4rem 1rem;
+      border-radius: 100px;
+      border: 1px solid color-mix(in srgb, var(--accent) 28%, transparent);
+      background: color-mix(in srgb, var(--accent) 7%, transparent);
+      cursor: default;
+      transition: color .25s, border-color .25s, background .25s,
+                  transform .3s cubic-bezier(.34,1.56,.64,1), box-shadow .3s;
+    }
+
+    /* Punto de color: da vida sin saturar el bloque */
+    .hero-chip::before {
+      content: '';
+      width: 5px; height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+      box-shadow: 0 0 8px color-mix(in srgb, var(--accent) 70%, transparent);
+      transition: transform .3s cubic-bezier(.34,1.56,.64,1);
+    }
+
+    .hero-chip:hover {
+      border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+      background: color-mix(in srgb, var(--accent) 14%, transparent);
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px -8px color-mix(in srgb, var(--accent) 65%, transparent);
+    }
+
+    .hero-chip:hover::before { transform: scale(1.5); }
+
+    /* El de IA lleva chispa propia en vez de punto */
+    .hero-chip--ai { font-weight: 600; }
+    .hero-chip--ai::before { display: none; }
+
+    .chip-spark {
+      color: var(--accent);
+      font-size: .75rem;
+      animation: spark-pulse 2.6s ease-in-out infinite;
+    }
+
+    @keyframes spark-pulse {
+      0%, 100% { opacity: 1;   transform: scale(1)   rotate(0deg); }
+      50%      { opacity: .55; transform: scale(1.25) rotate(90deg); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .chip-spark { animation: none; }
+    }
+
+    .scroll-cta {
+      font-size: .9rem;
+      font-weight: 500;
+      color: var(--muted-light);
+      text-decoration: none;
+      transition: color .2s;
+    }
+
+    .scroll-cta:hover { color: var(--fg); }
+
+    /* ── HERO STATS ─────────────────── */
+    .hero-stats {
+      display: flex;
+      gap: 2.5rem;
+      margin-bottom: 2.5rem;
+      flex-wrap: wrap;
+    }
+
+    .stat { display: flex; flex-direction: column; gap: .1rem; }
+
+    .stat-n {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -.04em;
+      color: var(--fg);
+      line-height: 1;
+    }
+
+    /* Unidad junto a la cifra: acompaña sin competir con ella */
+    .stat-unit {
+      font-size: .5em;
+      font-weight: 600;
+      letter-spacing: -.01em;
+      color: var(--muted-light);
+    }
+
+    .stat-l {
+      font-size: .72rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      color: var(--muted);
+    }
+
+    /* ── PROCESS ─────────────────────── */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.75rem 2.5rem;
+    }
+
+    .process-step {
+      --accent: #6366f1;
+      display: flex;
+      flex-direction: column;
+      gap: .65rem;
+      transition: opacity .7s ease, transform .6s cubic-bezier(.16, 1, .3, 1);
+    }
+
+    /* Los cuatro pasos van en orden, así que entran desde la izquierda uno
+       detrás de otro en vez de aparecer todos a la vez. */
+    .process-reveal {
+      opacity: 0;
+      transform: translateX(-18px);
+      transition-delay: var(--sd, 0ms);
+    }
+    .process-reveal.visible { opacity: 1; transform: none; }
+
+    .process-step:nth-child(4n+1) { --accent: #6366f1; }
+    .process-step:nth-child(4n+2) { --accent: #06b6d4; }
+    .process-step:nth-child(4n+3) { --accent: #a855f7; }
+    .process-step:nth-child(4n+4) { --accent: #10b981; }
+
+    .process-n {
+      display: flex;
+      align-items: center;
+      gap: .6rem;
+      font-size: .7rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      color: var(--accent);
+      transition: color .3s;
+    }
+
+    /* Regla que se dibuja junto al número al entrar el paso */
+    .process-n::after {
+      content: '';
+      height: 1px;
+      width: 0;
+      background: linear-gradient(90deg, var(--accent), transparent);
+      transition: width .7s cubic-bezier(.16, 1, .3, 1);
+      transition-delay: calc(var(--sd, 0ms) + 220ms);
+    }
+
+    .process-reveal.visible .process-n::after { width: 46px; }
+    .process-step:hover .process-n::after { width: 78px; transition-delay: 0s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .process-step { transition: none; }
+      .process-reveal { opacity: 1; transform: none; }
+      .process-n::after { transition: none; }
+    }
+
+    .process-step h4 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      letter-spacing: -.02em;
+      color: var(--fg);
+    }
+
+    .process-step p {
+      font-size: .9rem;
+      color: var(--muted-light);
+      line-height: 1.65;
+    }
+
+    /* ── WHAT I BUILD ──────────────── */
+    /* Rejilla de 6 columnas: permite anchos desiguales y un ritmo menos rígido */
+    .builds-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 1rem;
+      align-items: stretch;
+    }
+
+    a.build-card-link { grid-column: span 3; }
+    a.build-card-link[data-span="2"] { grid-column: span 2; }
+    a.build-card-link[data-span="4"] { grid-column: span 4; }
+    a.build-card-link[data-span="6"] { grid-column: span 6; }
+
+    .build-card {
+      position: relative;
+      height: 100%;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.75rem;
+      overflow: hidden;
+      isolation: isolate;
+      --accent: #6366f1;
+      transition: border-color .3s, transform .35s cubic-bezier(.16,1,.3,1), box-shadow .35s;
+    }
+
+    /* Halo suave que sigue al acento de cada tarjeta */
+    .build-card::before {
+      content: '';
+      position: absolute;
+      inset: -1px;
+      z-index: -1;
+      background: radial-gradient(420px circle at 15% 0%, color-mix(in srgb, var(--accent) 13%, transparent), transparent 70%);
+      opacity: 0;
+      transition: opacity .4s;
+    }
+
+    .build-card:hover {
+      border-color: color-mix(in srgb, var(--accent) 42%, var(--border));
+      transform: translateY(-5px);
+      box-shadow: 0 14px 40px -18px color-mix(in srgb, var(--accent) 55%, transparent);
+    }
+
+    .build-card:hover::before { opacity: 1; }
+
+    /* Índice editorial en la esquina */
+    .build-idx {
+      position: absolute;
+      top: 1.4rem;
+      right: 1.5rem;
+      font-family: 'Courier New', Courier, monospace;
+      font-size: .7rem;
+      font-weight: 700;
+      letter-spacing: .1em;
+      color: var(--border-hover);
+      transition: color .3s;
+    }
+    .build-card:hover .build-idx { color: var(--accent); }
+
+    .build-icon {
+      margin-bottom: 1.1rem;
+      color: var(--muted);
+      line-height: 0;
+      width: 26px;
+      transition: color .3s, transform .45s cubic-bezier(.34,1.56,.64,1);
+    }
+    .build-icon svg { width: 26px; height: 26px; display: block; overflow: visible; }
+    .build-card:hover .build-icon {
+      color: var(--accent);
+      transform: translateY(-2px) rotate(-6deg) scale(1.08);
+    }
+
+    .build-card h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      letter-spacing: -.02em;
+      margin-bottom: .35rem;
+    }
+
+    .build-meta {
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: .65rem;
+    }
+
+    .build-card p { font-size: .875rem; color: var(--muted-light); line-height: 1.65; }
+
+    /* Datos de prueba en vez de una etiqueta "Nuevo" */
+    .build-proof {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .55rem;
+      margin-top: 1.15rem;
+      font-size: .74rem;
+      font-weight: 600;
+      letter-spacing: .04em;
+      color: var(--muted);
+    }
+    .build-proof b {
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .build-proof i {
+      display: inline-block;
+      width: 3px; height: 3px;
+      border-radius: 50%;
+      background: var(--border-hover);
+    }
+
+    a.build-card-link {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+    }
+    a.build-card-link .build-card { cursor: pointer; }
+    .build-arrow {
+      position: absolute;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      font-size: .85rem;
+      color: var(--accent);
+      opacity: 0;
+      transform: translate(-6px, 6px);
+      transition: opacity .3s, transform .3s cubic-bezier(.16,1,.3,1);
+    }
+    a.build-card-link:hover .build-arrow {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* Entrada escalonada al hacer scroll */
+    .build-reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .7s cubic-bezier(.16,1,.3,1), transform .7s cubic-bezier(.16,1,.3,1);
+      transition-delay: var(--rd, 0ms);
+    }
+    .build-reveal.visible { opacity: 1; transform: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .build-reveal { transition: none; opacity: 1; transform: none; }
+      .build-card, .build-icon { transition: none; }
+    }
+
+    /* ── SECTIONS ──────────────────── */
+    section:not(#hero) {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 6rem 2rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-label {
+      font-size: .72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .14em;
+      color: var(--muted);
+      margin-bottom: 2.5rem;
+    }
+
+    .section-label + .section-sub { margin-top: -2rem; }
+
+    .section-sub {
+      font-size: .9rem;
+      color: var(--muted-light);
+      margin-bottom: 2.5rem;
+      line-height: 1.6;
+    }
+
+    .badge--founder {
+      background: linear-gradient(var(--bg-card), var(--bg-card)) padding-box,
+                  linear-gradient(135deg, #6366f1, #a855f7) border-box;
+      border-color: transparent;
+      color: #a855f7;
+    }
+
+    /* ── PROJECTS ──────────────────── */
+    .project-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+    }
+
+    .project {
+      --accent: #6366f1;
+      position: relative;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      isolation: isolate;
+      /* Una sola declaración con hover y entrada: si se dejan en reglas
+         separadas, .fade-in reemplaza el atajo y el hover deja de animarse. */
+      transition: border-color .3s, box-shadow .35s,
+                  opacity .7s ease, transform .5s cubic-bezier(.16, 1, .3, 1);
+    }
+
+    .project::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: radial-gradient(460px circle at 12% 0%,
+                  color-mix(in srgb, var(--accent) 12%, transparent), transparent 70%);
+      opacity: 0;
+      transition: opacity .4s;
+    }
+
+    /* Entrada escalonada — antes del :hover para que no le anule el transform */
+    .project-reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition-delay: var(--sd, 0ms);
+    }
+    .project-reveal.visible { opacity: 1; transform: none; }
+
+    .project:hover {
+      border-color: color-mix(in srgb, var(--accent) 42%, var(--border));
+      transform: translateY(-5px);
+      box-shadow: 0 14px 40px -18px color-mix(in srgb, var(--accent) 55%, transparent);
+      transition-delay: 0s;
+    }
+
+    .project:hover::before { opacity: 1; }
+
+    .project-accent { height: 3px; }
+
+    .project--roboteam .project-accent { background: linear-gradient(90deg, var(--accent-roboteam-a), var(--accent-roboteam-b)); }
+    .project--dentis  .project-accent { background: linear-gradient(90deg, var(--accent-dentis-a),  var(--accent-dentis-b)); }
+    .project--jabzip  .project-accent { background: linear-gradient(90deg, var(--accent-jabzip-a),  var(--accent-jabzip-b)); }
+
+    /* El halo del hover toma el color de la barra de cada producto */
+    .project--roboteam { --accent: var(--accent-roboteam-a); }
+    .project--dentis   { --accent: var(--accent-dentis-a); }
+    .project--jabzip   { --accent: var(--accent-jabzip-a); }
+    .project--roboteam.project--full { --accent: var(--accent-roboteam-b); }
+
+    .project--full { grid-column: 1 / -1; }
+
+    .project-install {
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+      background: rgba(0,0,0,.35);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: .65rem 1rem;
+      margin-bottom: 1.1rem;
+      font-family: 'Courier New', Courier, monospace;
+      font-size: .85rem;
+    }
+
+    /* El prompt y el comando siguen el acento de cada producto, igual que la
+       barra superior: con el índigo fijo, una tarjeta ámbar o verde tenía el
+       "$" de otro color que su propio degradado. */
+    .project-install::before {
+      content: '$';
+      color: var(--accent);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .project-install code {
+      /* El fondo de la caja es oscuro en ambos temas, así que el acento se
+         aclara mezclándolo con blanco para que el comando se lea bien. */
+      color: color-mix(in srgb, var(--accent) 45%, #fff);
+      letter-spacing: .01em;
+    }
+
+    .project-features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .45rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .project-features span {
+      font-size: .75rem;
+      font-weight: 500;
+      color: var(--muted-light);
+      background: color-mix(in srgb, var(--accent) 7%, transparent);
+      border: 1px solid color-mix(in srgb, var(--accent) 18%, transparent);
+      padding: .2rem .65rem;
+      border-radius: 100px;
+    }
+
+    .project-body { padding: 1.75rem; }
+
+    .project-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: .85rem;
+    }
+
+    .project h2 { font-size: 1.2rem; font-weight: 600; letter-spacing: -.02em; }
+
+    .project-url { font-size: .8rem; color: var(--muted-light); text-decoration: none; transition: color .2s; }
+    .project-url:hover { color: var(--fg); }
+
+    .badge {
+      font-size: .7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      color: var(--muted);
+      border: 1px solid var(--border-hover);
+      padding: .15rem .5rem;
+      border-radius: 4px;
+    }
+
+    .project p { font-size: .9rem; color: var(--muted-light); margin-bottom: 1.25rem; line-height: 1.65; }
+
+    .tags { list-style: none; display: flex; flex-wrap: wrap; gap: .4rem; }
+
+    .tags li {
+      font-size: .75rem;
+      font-weight: 500;
+      color: var(--muted-light);
+      background: rgba(255,255,255,.04);
+      border: 1px solid var(--border);
+      padding: .2rem .6rem;
+      border-radius: 4px;
+    }
+
+    /* ── BUSINESS CARD ─────────────── */
+    #card .card-showcase {
+      display: flex;
+      flex-direction: column;
+      gap: 2.5rem;
+    }
+
+    #card .card-face-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: .65rem;
+    }
+
+    #card .card-face-label {
+      font-size: .65rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* The 900×507 card scales to fit the container */
+    #card .bc-scale-box {
+      width: 100%;
+      overflow: hidden;
+    }
+
+    #card .bc-scaler {
+      width: 900px;
+      height: 507px;
+      transform-origin: top left;
+    }
+
+    /* ── FRONT CARD ── */
+    .bc-front {
+      width: 900px;
+      height: 507px;
+      border-radius: 20px;
+      background: #080808;
+      border: 1px solid #1e1e1e;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 52px 56px 44px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .bc-front::before {
+      content: '';
+      position: absolute;
+      top: -120px; right: -80px;
+      width: 380px; height: 380px;
+      background: radial-gradient(circle, rgba(99,102,241,.18) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .bc-accent {
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, #6366f1, #a855f7, #ec4899);
+    }
+
+    .bc-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+    }
+
+    .bc-logo { display: flex; align-items: center; gap: 14px; }
+
+    .bc-logo-text { display: flex; flex-direction: column; }
+
+    .bc-name {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -.03em;
+      color: #ededed;
+      line-height: 1;
+    }
+
+    .bc-role {
+      font-size: 12px;
+      font-weight: 500;
+      color: #555;
+      letter-spacing: .04em;
+      margin-top: 5px;
+    }
+
+    .bc-chips { display: flex; gap: 6px; }
+
+    .bc-chip {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .04em;
+      color: #555;
+      border: 1px solid #222;
+      padding: 4px 10px;
+      border-radius: 100px;
+    }
+
+    .bc-chip--ai {
+      color: #ededed;
+      border-color: transparent;
+      background:
+        linear-gradient(#080808, #080808) padding-box,
+        linear-gradient(135deg, #6366f1, #a855f7) border-box;
+    }
+
+    .bc-tagline {
+      position: absolute;
+      left: 56px;
+      top: 50%;
+      transform: translateY(-52%);
+    }
+
+    .bc-tagline-l1 {
+      font-size: 42px;
+      font-weight: 700;
+      letter-spacing: -.04em;
+      color: #ededed;
+      line-height: 1.1;
+      display: block;
+    }
+
+    .bc-tagline-l2 {
+      font-size: 42px;
+      font-weight: 700;
+      letter-spacing: -.04em;
+      line-height: 1.1;
+      display: block;
+      background: linear-gradient(135deg, #6366f1, #a855f7, #ec4899);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .bc-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 20px;
+      border-top: 1px solid #1a1a1a;
+    }
+
+    .bc-contact { display: flex; gap: 28px; }
+
+    .bc-contact span, .bc-contact a {
+      font-size: 12px;
+      font-weight: 400;
+      color: #555;
+      text-decoration: none;
+      letter-spacing: .01em;
+    }
+
+    .bc-email { color: #888 !important; font-weight: 500 !important; }
+
+    .bc-qr {
+      width: 48px; height: 48px;
+      border-radius: 6px;
+      background: #111;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 9px;
+      color: #333;
+      border: 1px solid #222;
+      font-weight: 600;
+      letter-spacing: .05em;
+    }
+
+    /* ── BACK CARD ── */
+    .bc-back {
+      width: 900px;
+      height: 507px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 40%, #a855f7 70%, #ec4899 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .bc-back::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 20% 80%, rgba(255,255,255,.08) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(0,0,0,.15) 0%, transparent 50%);
+      pointer-events: none;
+    }
+
+    .bc-back-name {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -.04em;
+      color: rgba(255,255,255,.95);
+      text-align: center;
+      position: relative;
+    }
+
+    .bc-back-tagline {
+      font-size: 15px;
+      font-weight: 400;
+      color: rgba(255,255,255,.65);
+      letter-spacing: .01em;
+      text-align: center;
+      position: relative;
+    }
+
+    .bc-divider {
+      width: 40px; height: 1px;
+      background: rgba(255,255,255,.3);
+      position: relative;
+    }
+
+    .bc-services {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      position: relative;
+    }
+
+    .bc-service {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,.9);
+    }
+
+    .bc-dot {
+      width: 3px; height: 3px;
+      background: rgba(255,255,255,.4);
+      border-radius: 50%;
+    }
+
+    /* ── ABOUT ──────────────────────── */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    .about-left h3 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -.035em;
+      line-height: 1.15;
+      color: var(--fg);
+    }
+
+    .about-right p { font-size: .95rem; color: var(--muted-light); line-height: 1.75; }
+    .about-right p + p { margin-top: 1rem; }
+
+    /* ── STACK ──────────────────────── */
+    .stack-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: .75rem;
+    }
+
+    .stack-item {
+      --accent: #6366f1;
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: .6rem;
+      padding: .85rem 1rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: .825rem;
+      font-weight: 500;
+      color: var(--muted-light);
+      overflow: hidden;
+      /* Una sola declaración: cubre hover y entrada, para que .fade-in no la pise */
+      transition: border-color .3s, color .3s, background .3s, box-shadow .35s,
+                  opacity .6s ease, transform .5s cubic-bezier(.16,1,.3,1);
+    }
+
+    /* Cada tecnología con su propio acento, en ciclo */
+    .stack-item:nth-child(5n+1) { --accent: #6366f1; }
+    .stack-item:nth-child(5n+2) { --accent: #06b6d4; }
+    .stack-item:nth-child(5n+3) { --accent: #a855f7; }
+    .stack-item:nth-child(5n+4) { --accent: #10b981; }
+    .stack-item:nth-child(5n+5) { --accent: #f59e0b; }
+
+    /* Entrada escalonada al entrar en pantalla */
+    .stack-reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition-delay: var(--sd, 0ms);
+    }
+    .stack-reveal.visible { opacity: 1; transform: none; }
+
+    .stack-item:hover {
+      color: var(--fg);
+      border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+      background: color-mix(in srgb, var(--accent) 6%, var(--bg-card));
+      transform: translateY(-3px);
+      box-shadow: 0 10px 26px -14px color-mix(in srgb, var(--accent) 70%, transparent);
+      transition-delay: 0s; /* el retardo de entrada no debe frenar el hover */
+    }
+
+    .stack-icon {
+      display: flex;
+      color: var(--muted);
+      transition: color .3s, transform .45s cubic-bezier(.34,1.56,.64,1);
+    }
+    .stack-icon svg { width: 18px; height: 18px; flex-shrink: 0; }
+
+    .stack-item:hover .stack-icon {
+      color: var(--accent);
+      transform: rotate(-8deg) scale(1.15);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .stack-item, .stack-icon { transition: none; }
+      .stack-reveal { opacity: 1; transform: none; }
+    }
+
+    /* ── CONTACT ────────────────────── */
+    #contact { text-align: center; border-bottom: 1px solid var(--border); }
+
+    .contact-inner { max-width: 480px; margin: 0 auto; }
+
+    #contact h3 {
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      font-weight: 700;
+      letter-spacing: -.04em;
+      line-height: 1.1;
+      margin-bottom: 1rem;
+    }
+
+    #contact p { color: var(--muted-light); margin-bottom: 2.25rem; }
+
+    .cta-button {
+      display: inline-block;
+      font-family: var(--font);
+      font-size: .95rem;
+      font-weight: 600;
+      color: #080808;
+      background: var(--fg);
+      text-decoration: none;
+      padding: .85rem 2rem;
+      border-radius: 8px;
+      transition: opacity .2s, transform .2s;
+    }
+
+    .cta-button:hover { opacity: .85; transform: translateY(-1px); }
+
+    /* ── AUDIT FORM ─────────────────── */
+    #audit {
+      border-bottom: 1px solid var(--border);
+    }
+    .audit-inner {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .audit-header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+    .audit-header h3 {
+      font-size: clamp(1.9rem, 4.5vw, 3rem);
+      font-weight: 700;
+      letter-spacing: -.04em;
+      line-height: 1.1;
+      margin-bottom: .85rem;
+    }
+    .audit-header h3 span { color: #6366f1; }
+    .audit-header p {
+      color: var(--muted-light);
+      font-size: 1rem;
+      max-width: 500px;
+      margin: 0 auto 1.5rem;
+    }
+    .audit-perks {
+      display: flex;
+      justify-content: center;
+      gap: .75rem;
+      flex-wrap: wrap;
+    }
+    .audit-perk {
+      font-size: .78rem;
+      font-weight: 600;
+      color: #6366f1;
+      background: rgba(99,102,241,.08);
+      border: 1px solid rgba(99,102,241,.2);
+      border-radius: 100px;
+      padding: .3rem .85rem;
+      letter-spacing: .03em;
+    }
+
+    /* Form card */
+    .audit-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.25rem 2.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .audit-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, #6366f1, #a855f7);
+    }
+
+    /* Progress */
+    .audit-progress {
+      display: flex;
+      align-items: center;
+      gap: .5rem;
+      margin-bottom: 2rem;
+    }
+    .audit-prog-step {
+      display: flex;
+      align-items: center;
+      gap: .4rem;
+      font-size: .8rem;
+      font-weight: 600;
+      color: var(--muted);
+      transition: color .3s;
+    }
+    .audit-prog-step.active { color: #6366f1; }
+    .audit-prog-step.done { color: #a855f7; }
+    .audit-prog-num {
+      width: 22px; height: 22px;
+      border-radius: 50%;
+      border: 1.5px solid currentColor;
+      display: flex; align-items: center; justify-content: center;
+      font-size: .72rem;
+      transition: background .3s, border-color .3s;
+    }
+    .audit-prog-step.active .audit-prog-num,
+    .audit-prog-step.done .audit-prog-num {
+      background: #6366f1;
+      border-color: #6366f1;
+      color: #fff;
+    }
+    .audit-prog-line {
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    /* Steps */
+    .audit-step { display: none; }
+    .audit-step.active { display: block; }
+
+    .audit-step-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--fg);
+      margin-bottom: 1.5rem;
+    }
+    .audit-fields {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+    .audit-field-full { grid-column: 1 / -1; }
+    .audit-label {
+      display: block;
+      font-size: .78rem;
+      font-weight: 600;
+      color: var(--muted-light);
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      margin-bottom: .45rem;
+    }
+    .audit-input,
+    .audit-select,
+    .audit-textarea {
+      width: 100%;
+      background: rgba(255,255,255,.04);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--fg);
+      font-family: var(--font);
+      font-size: .9rem;
+      padding: .7rem .95rem;
+      transition: border-color .2s, box-shadow .2s;
+      outline: none;
+      appearance: none;
+    }
+    .audit-input::placeholder,
+    .audit-textarea::placeholder { color: var(--muted); }
+    .audit-input:focus,
+    .audit-select:focus,
+    .audit-textarea:focus {
+      border-color: #6366f1;
+      box-shadow: 0 0 0 3px rgba(99,102,241,.12);
+    }
+    .audit-select {
+      cursor: pointer;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23888' d='M1 1l5 5 5-5'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right .9rem center;
+      padding-right: 2.25rem;
+    }
+    .audit-select option { background: #1a1a1a; color: var(--fg); }
+    .audit-textarea { resize: vertical; min-height: 100px; }
+
+    /* Chips multiselect */
+    .audit-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+      margin-top: .5rem;
+    }
+    .audit-chip {
+      font-size: .8rem;
+      font-weight: 500;
+      color: var(--muted-light);
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: 100px;
+      padding: .35rem .9rem;
+      cursor: pointer;
+      transition: border-color .2s, color .2s, background .2s;
+      user-select: none;
+    }
+    .audit-chip.selected {
+      border-color: #6366f1;
+      color: #a5b4fc;
+      background: rgba(99,102,241,.1);
+    }
+
+    /* Form nav */
+    .audit-form-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 2rem;
+      gap: 1rem;
+    }
+    .audit-btn-back {
+      font-family: var(--font);
+      font-size: .88rem;
+      font-weight: 600;
+      color: var(--muted-light);
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: .65rem 0;
+      transition: color .2s;
+    }
+    .audit-btn-back:hover { color: var(--fg); }
+    .audit-btn-next,
+    .audit-btn-submit {
+      font-family: var(--font);
+      font-size: .9rem;
+      font-weight: 700;
+      color: #fff;
+      background: #6366f1;
+      border: none;
+      border-radius: 8px;
+      padding: .75rem 1.75rem;
+      cursor: pointer;
+      transition: opacity .2s, transform .2s;
+    }
+    .audit-btn-next:hover,
+    .audit-btn-submit:hover { opacity: .85; transform: translateY(-1px); }
+    .audit-btn-submit { background: linear-gradient(135deg, #6366f1, #a855f7); }
+
+    /* Success */
+    .audit-success {
+      display: none;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    .audit-success-icon {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+    .audit-success h4 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--fg);
+      margin-bottom: .6rem;
+    }
+    .audit-success p {
+      color: var(--muted-light);
+      font-size: .95rem;
+      max-width: 380px;
+      margin: 0 auto;
+    }
+
+    @media (max-width: 600px) {
+      .audit-card { padding: 1.5rem 1.25rem; }
+      .audit-fields { grid-template-columns: 1fr; }
+      .audit-field-full { grid-column: 1; }
+    }
+
+    /* ── FOOTER ─────────────────────── */
+    footer {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 1.75rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: .8rem;
+      color: var(--muted);
+    }
+
+    .footer-links { display: flex; gap: 1.5rem; }
+
+    footer a { color: var(--muted); text-decoration: none; transition: color .2s; }
+    footer a:hover { color: var(--fg); }
+
+    /* ── ANIMATIONS ─────────────────── */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity .6s ease, transform .6s ease;
+    }
+
+    .fade-in.visible { opacity: 1; transform: none; }
+
+    /* ── RESPONSIVE ─────────────────── */
+    @media (max-width: 720px) {
+      nav { padding: 1rem 1.25rem; }
+      #hero { padding: 7rem 1.25rem 4rem; }
+      section:not(#hero) { padding: 4rem 1.25rem; }
+      .builds-grid { grid-template-columns: 1fr; }
+      a.build-card-link,
+      a.build-card-link[data-span="2"],
+      a.build-card-link[data-span="4"],
+      a.build-card-link[data-span="6"] { grid-column: 1 / -1; }
+      .process-grid { grid-template-columns: 1fr; gap: 2rem; }
+      .hero-stats { gap: 1.5rem; }
+      .project-grid { grid-template-columns: 1fr; }
+      .about-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+      .stack-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 480px) {
+      .stack-grid { grid-template-columns: 1fr; }
+      footer { flex-direction: column; gap: 1rem; text-align: center; }
+    }
+
+    /* ── THEME TOGGLE BUTTON ────────── */
+    .theme-btn {
+      background: none;
+      border: 1px solid var(--border-hover);
+      border-radius: 6px;
+      width: 34px; height: 34px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted-light);
+      cursor: pointer;
+      transition: border-color .2s, color .2s, transform .2s;
+      flex-shrink: 0;
+    }
+
+    .theme-btn:hover { border-color: var(--fg); color: var(--fg); transform: rotate(15deg); }
+
+    .theme-btn svg { width: 15px; height: 15px; }
+
+    .icon-sun  { display: none; }
+    .icon-moon { display: block; }
+
+    /* ── LIGHT MODE ─────────────────── */
+    @media (prefers-color-scheme: light) {
+      html:not([data-theme="dark"]) {
+        --bg: #ffffff;
+        --bg-card: #f8f8f8;
+        --fg: #0a0a0a;
+        --muted: #aaa;
+        --muted-light: #555;
+        --border: #ebebeb;
+        --border-hover: #ccc;
+      }
+      html:not([data-theme="dark"]) .cta-button { color: #fff; background: #0a0a0a; }
+      html:not([data-theme="dark"]) .tags li { background: rgba(0,0,0,.04); }
+      html:not([data-theme="dark"]) .icon-sun  { display: block; }
+      html:not([data-theme="dark"]) .icon-moon { display: none; }
+    }
+
+    html[data-theme="light"] {
+      --bg: #ffffff;
+      --bg-card: #f8f8f8;
+      --fg: #0a0a0a;
+      --muted: #aaa;
+      --muted-light: #555;
+      --border: #ebebeb;
+      --border-hover: #ccc;
+    }
+
+    html[data-theme="light"] .cta-button { color: #fff; background: #0a0a0a; }
+    html[data-theme="light"] .tags li    { background: rgba(0,0,0,.04); }
+    html[data-theme="light"] .icon-sun   { display: block; }
+    html[data-theme="light"] .icon-moon  { display: none; }
+
+    html[data-theme="dark"] .icon-sun  { display: none; }
+    html[data-theme="dark"] .icon-moon { display: block; }
+
+    /* ── COMPANIES TICKER ───────────── */
+    /* section#companies beats section:not(#hero) at same specificity, wins by cascade order */
+    section#companies {
+      max-width: 100%;
+      padding: 2.5rem 0 3.5rem;
+      overflow: visible;
+    }
+
+    .companies-header {
+      max-width: 860px;
+      margin: 0 auto 1.75rem;
+      padding: 0 2rem;
+    }
+
+    .ticker-wrap {
+      position: relative;
+      overflow: hidden;
+      width: 100vw;
+      margin-left: calc(-50vw + 50%);
+    }
+
+    .ticker-fade-l,
+    .ticker-fade-r {
+      position: absolute;
+      top: 0; bottom: 0;
+      width: 120px;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .ticker-fade-l { left: 0; background: linear-gradient(90deg, var(--bg) 20%, transparent); }
+    .ticker-fade-r { right: 0; background: linear-gradient(-90deg, var(--bg) 20%, transparent); }
+
+    .ticker-inner {
+      display: flex;
+      width: max-content;
+      animation: ticker-scroll 30s linear infinite;
+    }
+
+    .ticker-inner:hover { animation-play-state: paused; }
+
+    @keyframes ticker-scroll {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .co-item {
+      display: flex;
+      align-items: center;
+      gap: .85rem;
+      padding: .85rem 1.4rem;
+      margin: 0 .45rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      cursor: pointer;
+      transition: border-color .25s, transform .25s, box-shadow .25s;
+      user-select: none;
+    }
+
+    .co-item:hover {
+      border-color: var(--border-hover);
+    }
+
+    .co-item:hover {
+      border-color: var(--border-hover);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 30px rgba(0,0,0,.3);
+    }
+
+    .co-logo-wrap {
+      width: 38px; height: 38px;
+      flex-shrink: 0;
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .co-mark {
+      position: absolute;
+      inset: 0;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: .65rem;
+      font-weight: 800;
+      color: rgba(255,255,255,.95);
+      letter-spacing: .04em;
+      text-align: center;
+      line-height: 1;
+    }
+
+    .co-logo-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 10px;
+      background: transparent;
+      padding: 5px;
+      opacity: 0;
+      transition: opacity .25s;
+    }
+
+    .co-text { display: flex; flex-direction: column; gap: .2rem; }
+
+    .co-name {
+      font-size: .9rem;
+      font-weight: 600;
+      letter-spacing: -.01em;
+      color: var(--fg);
+      line-height: 1;
+    }
+
+    .co-sub {
+      font-size: .72rem;
+      font-weight: 400;
+      color: var(--muted);
+      letter-spacing: .01em;
+      line-height: 1;
+    }
+
+    .co-badge {
+      font-size: .6rem;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      padding: .2rem .6rem;
+      border-radius: 100px;
+      align-self: center;
+      flex-shrink: 0;
+    }
+
+    .co-badge--current {
+      background: rgba(34, 197, 94, .1);
+      color: #22c55e;
+      border: 1px solid rgba(34, 197, 94, .22);
+    }
+
+    .co-badge--past {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+    }
+
+    /* ── SERVICES ──────────────────── */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      align-items: start;
+    }
+
+    .svc-card {
+      --accent: #6366f1;
+      position: relative;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      overflow: hidden;
+      isolation: isolate;
+      /* Una sola declaración: hover y entrada juntos, sin que otra regla la pise */
+      transition: border-color .3s, box-shadow .35s,
+                  opacity .7s ease, transform .5s cubic-bezier(.16,1,.3,1);
+    }
+
+    /* Mismo halo de acento que las tarjetas de "Qué construyo" */
+    .svc-card::before {
+      content: '';
+      position: absolute;
+      inset: -1px;
+      z-index: -1;
+      background: radial-gradient(420px circle at 15% 0%, color-mix(in srgb, var(--accent) 13%, transparent), transparent 70%);
+      opacity: 0;
+      transition: opacity .4s;
+    }
+
+    /* Entrada escalonada */
+    .svc-reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition-delay: var(--sd, 0ms);
+    }
+    .svc-reveal.visible { opacity: 1; transform: none; }
+
+    .svc-card:hover {
+      border-color: color-mix(in srgb, var(--accent) 42%, var(--border));
+      transform: translateY(-5px);
+      box-shadow: 0 14px 40px -18px color-mix(in srgb, var(--accent) 55%, transparent);
+      transition-delay: 0s;
+    }
+
+    .svc-card:hover::before { opacity: 1; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .svc-card, .svc-icon { transition: none; }
+      .svc-reveal { opacity: 1; transform: none; }
+    }
+
+    .svc-icon {
+      width: 40px; height: 40px;
+      border-radius: 10px;
+      background: color-mix(in srgb, var(--accent) 10%, transparent);
+      border: 1px solid color-mix(in srgb, var(--accent) 20%, transparent);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform .45s cubic-bezier(.34,1.56,.64,1), background .3s, border-color .3s;
+    }
+
+    .svc-card:hover .svc-icon {
+      transform: translateY(-2px) rotate(-6deg) scale(1.08);
+      background: color-mix(in srgb, var(--accent) 18%, transparent);
+      border-color: color-mix(in srgb, var(--accent) 38%, transparent);
+    }
+
+    .svc-icon svg { width: 20px; height: 20px; }
+
+    .svc-title {
+      font-size: 1.05rem;
+      font-weight: 600;
+      letter-spacing: -.02em;
+      color: var(--fg);
+    }
+
+    .svc-desc {
+      font-size: .875rem;
+      color: var(--muted-light);
+      line-height: 1.65;
+    }
+
+    .svc-includes {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: .5rem;
+      flex: 1;
+    }
+
+    .svc-includes li {
+      font-size: .82rem;
+      color: var(--muted-light);
+      display: flex;
+      align-items: flex-start;
+      gap: .55rem;
+      line-height: 1.45;
+    }
+
+    .svc-includes li::before {
+      content: '→';
+      color: var(--accent);
+      font-size: .75rem;
+      flex-shrink: 0;
+      margin-top: .05rem;
+    }
+
+    .svc-ideal {
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--muted);
+      padding-top: .75rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .svc-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      font-size: .82rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+      transition: gap .2s;
+    }
+
+    .svc-cta:hover { gap: .65rem; }
+
+    @media (max-width: 860px) {
+      .services-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ── HERO ENTRANCE ANIMATIONS ────── */
+    @keyframes hero-up {
+      from { opacity: 0; transform: translateY(28px); }
+      to   { opacity: 1; transform: none; }
+    }
+
+    .ha {
+      opacity: 0;
+      animation: hero-up 0.75s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      animation-delay: var(--d, 0ms);
+    }
+
+    /* ── GRADIENT SHIFT ──────────────── */
+    @keyframes hue-spin {
+      from { filter: hue-rotate(0deg); }
+      to   { filter: hue-rotate(360deg); }
+    }
+
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#hero" class="nav-logo" aria-label="Jerges Bello">
+      <svg width="32" height="32" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="nav-g" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#6366f1"/>
+            <stop offset="100%" stop-color="#a855f7"/>
+          </linearGradient>
+        </defs>
+        <rect width="48" height="48" rx="11" fill="url(#nav-g)"/>
+        <path d="M 29 11 L 29 32 C 29 43 15 43 15 35" stroke="white" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <line x1="22" y1="11" x2="36" y2="11" stroke="white" stroke-width="6" stroke-linecap="round"/>
+      </svg>
+      <span class="nav-name">Jerges</span>
+    </a>
+
+    <div class="nav-right">
+      <div class="lang-switcher" role="group" aria-label="Language">
+        <a class="lang-btn active" aria-current="page" href="/en/" hreflang="en" lang="en" aria-label="English">EN</a>
+        <a class="lang-btn" href="/" hreflang="es" lang="es" aria-label="Español">ES</a>
+      </div>
+      <button class="theme-btn" id="theme-btn" aria-label="Toggle theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="5"/>
+          <line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+          <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+        </svg>
+      </button>
+      <a href="#audit" class="nav-cta">Get in touch</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="available-badge ha" style="--d:0ms">
+        <span class="dot"></span>
+        <span>Available for projects</span>
+      </div>
+
+      <h1 class="hero-brand ha" style="--d:80ms">
+        <span class="hero-brand-name" id="hero-name"><span class="hn-bar" aria-hidden="true"></span><span class="hn-clip">Jerges</span></span>
+        <span class="hero-brand-sub">Bello &nbsp;·&nbsp; <span>Software Architect &amp; AI Builder</span></span>
+      </h1>
+
+      <p class="hero-tagline ha" style="--d:180ms">
+        <span>Your idea,</span><br />
+        <span class="gradient-text">in production.</span>
+      </p>
+      <div class="hero-chips ha" style="--d:280ms">
+        <span class="hero-chip" style="--accent:#6366f1">Webs</span>
+        <span class="hero-chip" style="--accent:#06b6d4">Apps</span>
+        <span class="hero-chip" style="--accent:#10b981">Mobile</span>
+        <span class="hero-chip hero-chip--ai" style="--accent:#a855f7">
+          <span class="chip-spark">✦</span>
+          <span>AI Agents</span>
+        </span>
+        <span class="hero-chip" style="--accent:#f59e0b">Automation</span>
+      </div>
+      <p class="hero-sub ha" style="--d:360ms">Backend systems, AI agents and automation tools — from idea to production.</p>
+
+      <div class="hero-stats ha" style="--d:440ms">
+        <div class="stat">
+          <span class="stat-n"><span data-since="2008">18</span> <span class="stat-unit">years</span></span>
+          <span class="stat-l">(since 2008)</span>
+        </div>
+        <div class="stat">
+          <span class="stat-n" data-count="4">4</span>
+          <span class="stat-l">live products</span>
+        </div>
+        <div class="stat">
+          <span class="stat-n" data-count="9">9</span>
+          <span class="stat-l">AI agents active</span>
+        </div>
+        <div class="stat">
+          <span class="stat-n" data-count="3">3</span>
+          <span class="stat-l">enterprise teams led</span>
+        </div>
+      </div>
+
+      <a href="#work" class="scroll-cta ha" style="--d:540ms">See my work ↓</a>
+    </section>
+
+
+    <!-- WHAT I BUILD -->
+    <section id="builds">
+      <p class="section-label">What I build</p>
+      <div class="builds-grid">
+
+        <a class="build-card-link" data-span="3" href="#audit">
+        <div class="build-card" style="--accent:#6366f1">
+          <span class="build-idx">01</span>
+          <div class="build-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3c-3 4-3 14 0 18"/><path d="M12 3c3 4 3 14 0 18"/><line x1="3.5" y1="9" x2="20.5" y2="9"/><line x1="3.5" y1="15" x2="20.5" y2="15"/></svg></div>
+          <h3>Webs</h3>
+          <p class="build-meta">Landing pages · Corporate · Product</p>
+          <p>Landing pages that convert, corporate sites that build trust and product webs that sell — pixel-perfect design with blazing-fast performance.</p>
+          <span class="build-arrow">↗</span>
+        </div>
+        </a>
+
+        <a class="build-card-link" data-span="3" href="#work">
+        <div class="build-card" style="--accent:#06b6d4">
+          <span class="build-idx">02</span>
+          <div class="build-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M2 8h20"/><line x1="9" y1="21" x2="15" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/><path d="M7.5 12l-2 1.5 2 1.5"/><path d="M16.5 12l2 1.5-2 1.5"/></svg></div>
+          <h3>Apps</h3>
+          <p class="build-meta">E-commerce · Backoffice · APIs</p>
+          <p>E-commerce platforms, backoffice tools and custom APIs — full-stack products engineered to scale from day one.</p>
+          <span class="build-arrow">↗</span>
+        </div>
+        </a>
+
+        <a class="build-card-link" data-span="6" href="#work">
+        <div class="build-card" style="--accent:#a855f7">
+          <span class="build-idx">03</span>
+          <div class="build-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="17" r="2"/><circle cx="19" cy="17" r="2"/><circle cx="12" cy="17" r="2"/><line x1="12" y1="7" x2="12" y2="15"/><line x1="10.8" y1="6.4" x2="6.2" y2="15.3"/><line x1="13.2" y1="6.4" x2="17.8" y2="15.3"/><line x1="7" y1="17" x2="10" y2="17"/><line x1="14" y1="17" x2="17" y2="17"/></svg></div>
+          <h3>AI Agents</h3>
+          <p>9 specialized agents — from secretary to trader — running your business around the clock. They respond, execute and automate via Telegram, WhatsApp and Slack. You sleep, they work.</p>
+          <div class="build-proof">
+            <span><b>9</b> <span>agents in production</span></span>
+            <i></i>
+            <span>Running 24/7</span>
+            <i></i>
+            <span>Bedrock · Spring AI · RAG</span>
+          </div>
+          <span class="build-arrow">↗</span>
+        </div>
+        </a>
+
+        <a class="build-card-link" data-span="4" href="#audit">
+        <div class="build-card" style="--accent:#10b981">
+          <span class="build-idx">04</span>
+          <div class="build-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M5 6.5h14"/><path d="M5 17.5h14"/><line x1="9.5" y1="20" x2="14.5" y2="20"/><rect x="8" y="9.5" width="3" height="3" rx=".75"/><rect x="13" y="9.5" width="3" height="3" rx=".75"/><line x1="8" y1="14.5" x2="16" y2="14.5"/></svg></div>
+          <h3>Mobile</h3>
+          <p class="build-meta">iOS · Android · React Native</p>
+          <p>Native-quality iOS and Android apps built with React Native — one codebase, two platforms, shipped fast. From idea to the App Store and Google Play.</p>
+          <span class="build-arrow">↗</span>
+        </div>
+        </a>
+
+        <a class="build-card-link" data-span="2" href="#audit">
+        <div class="build-card" style="--accent:#f59e0b">
+          <span class="build-idx">05</span>
+          <div class="build-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="1 4 1 10 7 10"/><polyline points="23 20 23 14 17 14"/><path d="M20.49 9A9 9 0 0 0 5.64 5.64L1 10m22 4l-4.64 4.36A9 9 0 0 1 3.51 15"/></svg></div>
+          <h3>Automation</h3>
+          <p>Kafka-powered pipelines, webhook integrations and smart workflows that kill repetition — so your business runs itself.</p>
+          <span class="build-arrow">↗</span>
+        </div>
+        </a>
+
+        <a class="build-card-link" data-span="6" href="#about">
+        <div class="build-card" style="--accent:#8b5cf6">
+          <span class="build-idx">06</span>
+          <div class="build-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12,2 14.6,3.5 14.6,6.5 12,8 9.4,6.5 9.4,3.5"/><polygon points="5.5,13.5 8.1,15 8.1,18 5.5,19.5 2.9,18 2.9,15"/><polygon points="18.5,13.5 21.1,15 21.1,18 18.5,19.5 15.9,18 15.9,15"/><line x1="12" y1="8" x2="5.5" y2="13.5"/><line x1="12" y1="8" x2="18.5" y2="13.5"/></svg></div>
+          <h3>Architecture</h3>
+          <p class="build-meta">Microservices · Event-driven · Cloud</p>
+          <p>Designing systems that don't fall over since 2008. CQRS, event sourcing, microservices — built for the teams at El Corte Inglés, Barceló and JumboTours, now available for you.</p>
+          <span class="build-arrow">↗</span>
+        </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work">
+      <p class="section-label">My products</p>
+      <p class="section-sub">Personal products I built and run alongside my professional work — my code, my servers, my vision.</p>
+      <div class="project-grid">
+
+        <article class="project project--roboteam">
+          <div class="project-accent"></div>
+          <div class="project-body">
+            <div class="project-top">
+              <h2>Roboteam</h2>
+              <div style="display:flex;gap:.4rem;align-items:center;">
+                <span class="badge badge--founder">Founder</span>
+                <a href="https://www.roboteam.es" target="_blank" rel="noopener" class="project-url">roboteam.es ↗</a>
+              </div>
+            </div>
+            <p>Your team of AI agents working for you 24/7. 9 specialized agents — from secretary to trader — automating your business via Telegram, WhatsApp and Slack.</p>
+            <ul class="tags">
+              <li>AI Agents</li><li>TypeScript</li><li>Telegram</li><li>WhatsApp</li><li>Slack</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project project--dentis">
+          <div class="project-accent"></div>
+          <div class="project-body">
+            <div class="project-top">
+              <h2>Dentis</h2>
+              <div style="display:flex;gap:.4rem;align-items:center;">
+                <span class="badge badge--founder">Founder</span>
+                <span class="badge">SaaS</span>
+                <a href="https://d3tv842cpzfh1w.cloudfront.net" target="_blank" rel="noopener" class="project-url">dentis ↗</a>
+              </div>
+            </div>
+            <p>Multi-tenant SaaS for dental clinic management. 9 hexagonal Maven modules — scheduling, digital clinical records with interactive odontogram, billing, document management and an AI clinical assistant. RAG over clinic documents powered by Amazon Bedrock Nova Pro, with real-time PubMed search, drug interaction checks (RxNorm), ICD-10 lookup and dosage calculation — streamed live via SSE.</p>
+            <ul class="tags">
+              <li>Java 25 · Spring Boot 4</li><li>Angular 18</li><li>Amazon Bedrock Nova Pro</li><li>Spring AI · pgvector</li><li>PostgreSQL 16</li><li>AWS S3 · Terraform</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project project--jabzip project--full">
+          <div class="project-accent"></div>
+          <div class="project-body">
+            <div class="project-top">
+              <h2>jabzip</h2>
+              <div style="display:flex;gap:.4rem;align-items:center;">
+                <span class="badge badge--founder">Founder</span>
+                <span class="badge">Desktop app</span>
+                <a href="https://jabzip.roboteam.es" target="_blank" rel="noopener" class="project-url">jabzip.roboteam.es ↗</a>
+              </div>
+            </div>
+            <p>File compression that goes well past ZIP. Its own .jab format turned a real 97 MB folder into a single 17 MB file — 82% smaller, below 7-Zip at its maximum — and a password hides the contents and even the file names, without ever leaving your computer. It still opens the .zip, .7z, .rar and .tar files people send you. Free for personal use on Windows, macOS and Linux, with a browser version that installs nothing and a jab command line for servers and automated backups.</p>
+            <div class="project-install"><code>brew install jerges/jabzip/jab</code></div>
+            <div class="project-features">
+              <span>Own .jab format</span>
+              <span>Encrypted file names</span>
+              <span>Opens ZIP · 7z · RAR · TAR</span>
+              <span>Fast mode 9× quicker than ZIP</span>
+              <span>Everything runs on your machine</span>
+              <span>Browser version, no install</span>
+              <span>Integrity check on every archive</span>
+              <span>Free for personal use</span>
+            </div>
+            <ul class="tags">
+              <li>Windows · macOS · Linux</li><li>CLI jab</li><li>Homebrew · APT · RPM</li><li>Docker</li><li>In-browser</li><li>Stripe</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project project--roboteam project--full">
+          <div class="project-accent"></div>
+          <div class="project-body">
+            <div class="project-top">
+              <h2>RoboTeam CLI</h2>
+              <div style="display:flex;gap:.4rem;align-items:center;">
+                <span class="badge badge--founder">Founder</span>
+                <span class="badge">npm</span>
+              </div>
+            </div>
+            <p>Terminal client for the RoboTeam AI agents. Real-time streaming, file editing with diff preview, background tasks and AI-powered git commits — all from the shell.</p>
+            <div class="project-install"><code>npm install -g roboteam</code></div>
+            <div class="project-features">
+              <span>Interactive REPL</span>
+              <span>File editing + diff preview</span>
+              <span>Background tasks (&amp;)</span>
+              <span>AI commit generator</span>
+              <span>Code review via pipe</span>
+              <span>10 specialized agents</span>
+              <span>Context compression</span>
+              <span>Permission system</span>
+            </div>
+            <ul class="tags">
+              <li>TypeScript · Node.js</li><li>AWS Lambda</li><li>Cognito</li><li>Streaming SSE</li><li>API Gateway</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- HOW I WORK -->
+    <section id="process">
+      <p class="section-label">How I work</p>
+      <div class="process-grid">
+
+        <div class="process-step">
+          <span class="process-n">01</span>
+          <h4>Listen</h4>
+          <p>I start by understanding the real problem, not just the brief. Most software fails because it solves the wrong thing.</p>
+        </div>
+
+        <div class="process-step">
+          <span class="process-n">02</span>
+          <h4>Architect</h4>
+          <p>Before a single line of code, I design the system. Tech choices, data flow, integrations — mapped before they become technical debt.</p>
+        </div>
+
+        <div class="process-step">
+          <span class="process-n">03</span>
+          <h4>Ship</h4>
+          <p>Fast iterations, real feedback. I deploy early and often. &quot;In production&quot; isn't the finish line — it's where the real work starts.</p>
+        </div>
+
+        <div class="process-step">
+          <span class="process-n">04</span>
+          <h4>Code clean</h4>
+          <p>Every project follows Clean Code and SOLID principles — descriptive names, single-responsibility functions, decoupled layers. Code the next developer can read in seconds.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <p class="section-label">Services</p>
+      <div class="services-grid">
+
+        <!-- Architecture & Consulting -->
+        <div class="svc-card" style="--accent:#6366f1">
+          <div class="svc-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="12,2 14.6,3.5 14.6,6.5 12,8 9.4,6.5 9.4,3.5"/>
+              <polygon points="5.5,13.5 8.1,15 8.1,18 5.5,19.5 2.9,18 2.9,15"/>
+              <polygon points="18.5,13.5 21.1,15 21.1,18 18.5,19.5 15.9,18 15.9,15"/>
+              <line x1="12" y1="8" x2="5.5" y2="13.5"/>
+              <line x1="12" y1="8" x2="18.5" y2="13.5"/>
+            </svg>
+          </div>
+          <h3 class="svc-title">Architecture &amp; Consulting</h3>
+          <p class="svc-desc">Technical review and system design for teams that need to scale — without accumulating debt.</p>
+          <ul class="svc-includes">
+            <li>Audit of your current tech stack</li>
+            <li>Microservice and cloud architecture design</li>
+            <li>Technical documentation and roadmap</li>
+            <li>Weekly sessions + async support</li>
+          </ul>
+          <div class="svc-ideal">Ideal for: CTOs · Tech leads · Scaling teams</div>
+          <a href="#audit" class="svc-cta">Let's talk →</a>
+        </div>
+
+        <!-- AI Agents & Automation -->
+        <div class="svc-card" style="--accent:#a855f7">
+          <div class="svc-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="5" r="2"/>
+              <circle cx="5" cy="17" r="2"/>
+              <circle cx="19" cy="17" r="2"/>
+              <circle cx="12" cy="17" r="2"/>
+              <line x1="12" y1="7" x2="12" y2="15"/>
+              <line x1="10.8" y1="6.4" x2="6.2" y2="15.3"/>
+              <line x1="13.2" y1="6.4" x2="17.8" y2="15.3"/>
+              <line x1="7" y1="17" x2="10" y2="17"/>
+              <line x1="14" y1="17" x2="17" y2="17"/>
+            </svg>
+          </div>
+          <h3 class="svc-title">AI Agents &amp; Automation</h3>
+          <p class="svc-desc">Custom AI agents trained on your business — working for you 24/7 via Telegram, WhatsApp and Slack.</p>
+          <ul class="svc-includes">
+            <li>Custom agents for your workflow</li>
+            <li>Integration with Telegram, WhatsApp, Slack</li>
+            <li>Automation of repetitive processes</li>
+            <li>Trained on your documents and data</li>
+          </ul>
+          <div class="svc-ideal">Ideal for: Businesses that want to scale without hiring</div>
+          <a href="#audit" class="svc-cta">Let's talk →</a>
+        </div>
+
+        <!-- Full Product Development -->
+        <div class="svc-card" style="--accent:#10b981">
+          <div class="svc-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="1 4 1 10 7 10"/>
+              <polyline points="23 20 23 14 17 14"/>
+              <path d="M20.49 9A9 9 0 0 0 5.64 5.64L1 10m22 4l-4.64 4.36A9 9 0 0 1 3.51 15"/>
+            </svg>
+          </div>
+          <h3 class="svc-title">Full Product Development</h3>
+          <p class="svc-desc">From idea to production — backend, APIs, mobile or web. One engineer who sees the whole picture.</p>
+          <ul class="svc-includes">
+            <li>Full backend: API, database, infra</li>
+            <li>Web, mobile (iOS + Android) or both</li>
+            <li>Deploy to production with CI/CD</li>
+            <li>External integrations and third-party APIs</li>
+          </ul>
+          <div class="svc-ideal">Ideal for: Founders · Startups · New products</div>
+          <a href="#audit" class="svc-cta">Let's talk →</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- BUSINESS CARD (hidden — the web itself is the card) -->
+    <section id="card" style="display:none">
+      <p class="section-label">Business card</p>
+
+      <div class="card-showcase">
+
+        <!-- FRONT -->
+        <div class="card-face-wrap">
+          <span class="card-face-label">Front</span>
+          <div class="bc-scale-box" id="bc-front-box">
+            <div class="bc-scaler" id="bc-front-scaler">
+              <div class="bc-front">
+                <div class="bc-accent"></div>
+
+                <div class="bc-top">
+                  <div class="bc-logo">
+                    <svg width="44" height="44" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                      <defs>
+                        <linearGradient id="bc-g1" x1="0" y1="0" x2="1" y2="1">
+                          <stop offset="0%" stop-color="#6366f1"/>
+                          <stop offset="100%" stop-color="#a855f7"/>
+                        </linearGradient>
+                      </defs>
+                      <rect width="48" height="48" rx="11" fill="url(#bc-g1)"/>
+                      <path d="M 29 11 L 29 32 C 29 43 15 43 15 35" stroke="white" stroke-width="6" fill="none" stroke-linecap="round"/>
+                      <line x1="22" y1="11" x2="36" y2="11" stroke="white" stroke-width="6" stroke-linecap="round"/>
+                    </svg>
+                    <div class="bc-logo-text">
+                      <span class="bc-name">Jerges <span style="font-weight:300;color:#444">Bello</span></span>
+                      <span class="bc-role">Software Architect &nbsp;·&nbsp; AI Builder</span>
+                    </div>
+                  </div>
+                  <div class="bc-chips">
+                    <span class="bc-chip">Mobile</span>
+                    <span class="bc-chip bc-chip--ai">✦ <span>AI Agents</span></span>
+                    <span class="bc-chip">Automation</span>
+                  </div>
+                </div>
+
+                <div class="bc-tagline">
+                  <span class="bc-tagline-l1">Your idea,</span>
+                  <span class="bc-tagline-l2">in production.</span>
+                </div>
+
+                <div class="bc-bottom">
+                  <div class="bc-contact">
+                    <span class="bc-email">jergesbello@roboteam.es</span>
+                    <span>roboteam.es</span>
+                    <span>jerges.roboteam.es</span>
+                  </div>
+                  <a href="https://jerges.roboteam.es/card.vcf" title="Añadir contacto"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAYAAACtWK6eAAAAAklEQVR4AewaftIAAAXrSURBVO3BgW1kyZIEQWeiFWgdXH+JQhd+Aa5ygBq8JYfHMPt4v9+fVNXRUFWroapWQ1WthqpaDVW1Gqpq9eIPkvDTqGyScENlk4QTlScl4V+ksknCT6NyMlTVaqiq1VBVq6GqVkNVrV78BZXvloR/URI2KidJuKWyScItlf+ayndLwo2hqlZDVa2GqloNVbUaqmo1VNXqxcOS8BSVJ6mcJOEkCbdUNkn4CionSdgk4UTlKyThKSpPGapqNVTVaqiq1VBVq6GqVi9+kSScqJwkYaNyS+UrJOGWSv1fQ1WthqpaDVW1GqpqNVTVaqiq1YtfROWGyiYJJyqbJJyoPEnlVhJOVH6zoapWQ1WthqpaDVW1Gqpq9eJhKj9NEm6p3FI5ScJG5SQJXyEJJypPUvkXDVW1GqpqNVTVaqiq1VBVq6GqVi/+QhJ+oiScqJwk4VYSNipfQeUkCRuVkyQ8JQk/zVBVq6GqVkNVrYaqWg1Vtfp4v9+f/BJJuKGyScKJyiYJ30ml7gxVtRqqajVU1WqoqtVQVauhqlYf7/f7k0USTlQ2SbilcpKEJ6ncSMJ3UzlJwldQuZWEE5VbSdionCThlsrJUFWroapWQ1WthqpaDVW1evFFVG6p3ErCJgnfSeUrqJwk4VYSnpKEWyq3VDZJuDFU1WqoqtVQVauhqlZDVa1e/IHKSRI2Kk9Jwm+QhI3KrSTcUjlJwi2VW0m4lYRbKjeGqloNVbUaqmo1VNVqqKrVUFWrj/f7/ckiCbdUTpLwJJWTJNxSOUnCT6RykoR/lcpXSMKJyslQVauhqlZDVa2GqloNVbX6eL/fn1xKwkblJAnfTeUpSThReVISTlQ2SThRuZWEE5WvkIRbKk8Zqmo1VNVqqKrVUFWroapWQ1WtXvxBEk5UNkk4Udkk4UTlVhL+VUk4UbmVhFtJuKVykoRbKrdUNkk4ScItlZOhqlZDVa2GqloNVbUaqmr14g9UTpKwUfkKSThReUoSNiq3VE6SsFE5ScItlU0STpJworJJwq0knKh8p6GqVkNVrYaqWg1VtRqqajVU1erFHyThKUnYqJwkYaNyKwknKreS8BSVJ6n8BionSdio3BiqajVU1WqoqtVQVauhqlYv/oLKLZVNEk5UNkk4UdmonCThlspJEjYqv4HKU5KwUfmvDVW1GqpqNVTVaqiq1VBVq6GqVh/v9/uTS0nYqJwkYaPylCQ8RWWThBOVTRJOVDZJOFHZJOFE5VYSTlRuJWGjcpKEJ6ncGKpqNVTVaqiq1VBVq6GqVi/+IAknKpsknKjcSsKTVG4k4VYSNio/jcqtJNxKwonKJgknKk8Zqmo1VNVqqKrVUFWroapWQ1WtPt7v9ydfIAlPUjlJwldQ+QpJ+BepbJJwovKkJJyoPGWoqtVQVauhqlZDVa2Gqlq9+AtJ2KjcUjlJwiYJT1G5lYQTlU0STlR+miTcSsJPM1TVaqiq1VBVq6GqVkNVrT7e7/cnv0QSTlROknBLZZOEWypPScJG5SQJJypPSsJ3UjkZqmo1VNVqqKrVUFWroapWQ1WtXvxBEn4alaeobJJwkoRbKl9BZZOEpyThROVJKidJ2KjcGKpqNVTVaqiq1VBVq6GqVi/+gsp3S8J/LQkblZ8mCRuVkyTcUvn/Yqiq1VBVq6GqVkNVrYaqWg1VtXrxsCQ8ReVJKk9JwonKrSTcUtkk4UTlKUn4CiqbJPzXhqpaDVW1GqpqNVTVaqiq1YtfJAknKicqmyTcSsJTkvCkJJyonCRho3KShFtJ2KjcSsKJyslQVauhqlZDVa2GqloNVbUaqmr1ov5pKidJ2KjcUjlJwldQuZWEE5WnDFW1GqpqNVTVaqiq1VBVqxcPU/lXqZwk4UTlVhK+gspPo3IrCRuVkyRsVG4MVbUaqmo1VNVqqKrVUFWroapWL/5CEn6iJJyo3FI5ScJG5SlJ2KicJOEpKpskPEXlOw1VtRqqajVU1WqoqtVQVauP9/v9SVUdDVW1GqpqNVTVaqiq1VBVq/8B3XQbREXRodsAAAAASUVORK5CYII=" width="52" height="52" style="border-radius:6px;display:block;"></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- BACK -->
+        <div class="card-face-wrap">
+          <span class="card-face-label">Back</span>
+          <div class="bc-scale-box" id="bc-back-box">
+            <div class="bc-scaler" id="bc-back-scaler">
+              <div class="bc-back">
+                <div style="position:relative">
+                  <svg width="72" height="72" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="48" height="48" rx="11" fill="rgba(255,255,255,0.15)"/>
+                    <path d="M 29 11 L 29 32 C 29 43 15 43 15 35" stroke="white" stroke-width="6" fill="none" stroke-linecap="round"/>
+                    <line x1="22" y1="11" x2="36" y2="11" stroke="white" stroke-width="6" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <div class="bc-back-name">Jerges <span style="font-weight:300;opacity:.7">Bello</span></div>
+                <div class="bc-back-tagline">Your idea, in production.</div>
+                <div class="bc-divider"></div>
+                <div class="bc-services">
+                  <span class="bc-service">Apps</span>
+                  <span class="bc-dot"></span>
+                  <span class="bc-service">AI Agents</span>
+                  <span class="bc-dot"></span>
+                  <span class="bc-service">Automation</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <p class="section-label">About</p>
+      <div class="about-grid">
+        <div class="about-left">
+          <h3>
+            <span>Since 2008,</span><br />
+            <span>shipping products.</span>
+          </h3>
+        </div>
+        <div class="about-right">
+          <p>Across companies like El Corte Inglés, Knowmadmood, JumboTours, Concatel, Avoris, Juniper, Banesco, TCS and Movilnet — designing microservice architectures, event-driven systems with Kafka and cloud infrastructure on AWS and Azure. Currently working at Knowmadmood and El Corte Inglés.</p>
+          <p>Alongside that, I build my own products. Roboteam, Dentis, jabzip and Adakadavra — built from scratch, 100% my code, running on my servers. Same rigour as enterprise, applied to problems I care about.</p>
+          <p>Based in Spain. Available for projects worldwide. I work fast, communicate clearly, and ship things that work.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPANIES TICKER -->
+    <section id="companies">
+      <div class="companies-header">
+        <p class="section-label">Companies I've worked with</p>
+      </div>
+      <div class="ticker-wrap">
+        <div class="ticker-fade-l" aria-hidden="true"></div>
+        <div class="ticker-fade-r" aria-hidden="true"></div>
+        <div class="ticker-inner" aria-label="Companies I have worked with">
+
+          <!-- ITEMS SET 1 — ordered most-recent → oldest -->
+          <div class="co-item" data-url="https://www.elcorteingles.es">
+            <div class="co-logo-wrap">
+              <div class="co-mark" style="background:linear-gradient(135deg,#005a2e,#007a3e)">ECI</div>
+              <img class="co-logo-img" src="https://logo.clearbit.com/elcorteingles.es" data-fallback="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://elcorteingles.es&size=128" alt="El Corte Inglés" loading="eager" onload="this.style.opacity=1;this.style.background='#fff'" onerror="coLogoError(this)">
+            </div>
+            <div class="co-text">
+              <span class="co-name">El Corte Inglés</span>
+              <span class="co-sub">Retail · Madrid</span>
+            </div>
+            <span class="co-badge co-badge--current">Current</span>
+          </div>
+
+          <div class="co-item" data-url="https://www.knowmadmood.com/es">
+            <div class="co-logo-wrap">
+              <div class="co-mark" style="background:linear-gradient(135deg,#7c3aed,#6366f1)">KM</div>
+              <img class="co-logo-img" src="https://logo.clearbit.com/knowmadmood.com" data-fallback="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://knowmadmood.com&size=128" alt="Knowmadmood" loading="eager" onload="this.style.opacity=1;this.style.background='#fff'" onerror="coLogoError(this)">
+            </div>
+            <div class="co-text">
+              <span class="co-name">Knowmadmood</span>
+              <span class="co-sub">Tech Consulting · Madrid</span>
+            </div>
+            <span class="co-badge co-badge--current">Current</span>
+          </div>
+
+          <div class="co-item" data-url="https://www.jumbotours.com">
+            <div class="co-logo-wrap">
+              <div class="co-mark" style="background:linear-gradient(135deg,#0369a1,#0ea5e9)">JT</div>
+              <img class="co-logo-img" src="https://logo.clearbit.com/jumbotours.com" data-fallback="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://jumbotours.com&size=128" alt="Jumbotours" loading="eager" onload="this.style.opacity=1;this.style.background='#fff'" onerror="coLogoError(this)">
+            </div>
+            <div class="co-text">
+              <span class="co-name">Jumbotours</span>
+              <span class="co-sub">Travel · Spain</span>
+            </div>
+            <span class="co-badge co-badge--past">Past</span>
+          </div>
+
+          <div class="co-item" data-url="https://siigroup-spain.com/">
+            <div class="co-logo-wrap">
+              <div class="co-mark" style="background:linear-gradient(135deg,#0e7490,#06b6d4)">SII</div>
+              <img class="co-logo-img" src="https://logo.clearbit.com/siigroup-spain.com" data-fallback="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://siigroup-spain.com&size=128" alt="Concatel" loading="eager" onload="this.style.opacity=1;this.style.background='#fff'" onerror="coLogoError(this)">
+            </div>
+            <div class="co-text">
+              <span class="co-name">Concatel</span>
+              <span class="co-sub">IT Consulting · Spain</span>
+            </div>
+            <span class="co-badge co-badge--past">Past</span>
+          </div>
+
+          <div class="co-item" data-url="https://www.btravel.com">
+            <div class="co-logo-wrap">
+              <div class="co-mark" style="background:linear-gradient(135deg,#c2410c,#f97316)">AV</div>
+              <img class="co-logo-img" src="https://logo.clearbit.com/btravel.com" data-fallback="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://btravel.com&size=128" alt="Avoris" loading="eager" onload="this.style.opacity=1;this.style.background='#fff'" onerror="coLogoError(this)">
+            </div>
+            <div class="co-text">
+              <span class="co-name">Avoris</span>
+              <span class="co-sub">Travel · Barceloviajes</span>
+            </div>
+            <span class="co-badge co-badge--past">Past</span>
+          </div>
+
+          <div class="co-item" data-url="https://ejuniper.com/es/">
+            <div class="co-logo-wrap">
+              <div class="co-mark" style="background:linear-gradient(135deg,#065f46,#059669)">JNP</div>
+              <img class="co-logo-img" src="https://logo.clearbit.com/ejuniper.com" data-fallback="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ejuniper.com&size=128" alt="Juniper" loading="eager" onload="this.style.opacity=1;this.style.background='#fff'" onerror="coLogoError(this)">
+            </div>
+            <div class="co-text">
+              <span class="co-name">Juniper</span>
+              <span class="co-sub">Travel Tech · Spain</span>
+            </div>
+            <span class="co-badge co-badge--past">Past</span>
+          </div>
+
+          <div class="co-item" data-url="https://www.banesco.com">
+            <div class="co-logo-wrap">
+              <div class="co-mark" style="background:linear-gradient(135deg,#004085,#0056b3)">BAN</div>
+              <img class="co-logo-img" src="https://logo.clearbit.com/banesco.com" data-fallback="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.banesco.com&size=128" alt="Banesco" loading="eager" onload="this.style.opacity=1;this.style.background='#fff'" onerror="coLogoError(this)">
+            </div>
+            <div class="co-text">
+              <span class="co-name">Banesco</span>
+              <span class="co-sub">Banking · Venezuela</span>
+            </div>
+            <span class="co-badge co-badge--past">Past</span>
+          </div>
+
+          <div class="co-item" data-url="https://tcs.com.ve">
+            <div class="co-logo-wrap">
+              <div class="co-mark" style="background:linear-gradient(135deg,#1e3a8a,#1d4ed8)">TCS</div>
+              <img class="co-logo-img" src="https://logo.clearbit.com/tcs.com.ve" data-fallback="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://tcs.com.ve&size=128" alt="TCS" loading="eager" onload="this.style.opacity=1;this.style.background='#fff'" onerror="coLogoError(this)">
+            </div>
+            <div class="co-text">
+              <span class="co-name">TCS</span>
+              <span class="co-sub">IT Services · Venezuela</span>
+            </div>
+            <span class="co-badge co-badge--past">Past</span>
+          </div>
+
+          <div class="co-item" data-url="http://www.movilnet.com.ve/sitio/">
+            <div class="co-logo-wrap">
+              <div class="co-mark" style="background:linear-gradient(135deg,#b91c1c,#ef4444)">MOV</div>
+              <img class="co-logo-img" src="https://logo.clearbit.com/movilnet.com.ve" data-fallback="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.movilnet.com.ve/sitio/&size=128" alt="Movilnet" loading="eager" onload="this.style.opacity=1;this.style.background='#fff'" onerror="coLogoError(this)">
+            </div>
+            <div class="co-text">
+              <span class="co-name">Movilnet</span>
+              <span class="co-sub">Telecoms · Venezuela</span>
+            </div>
+            <span class="co-badge co-badge--past">Past</span>
+          </div>
+
+          <!-- ITEMS SET 2 (seamless loop duplicate) -->
+          <div class="co-item" aria-hidden="true" data-url="https://www.elcorteingles.es">
+            <div class="co-logo-wrap">
+              <div class="co-mark" style="background:linear-gradient(135deg,#005a2e,#007a3e)">ECI</div>
+              <img class="co-logo-img" src="https://logo.clearbit.com/elcorteingles.es" data-fallback="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://elcorteingles.es&size=128" alt="" loading="eager" onload="this.style.opacity=1;this.style.background='#fff'" onerror="coLogoError(this)">
+            </div>
+            <div class="co-text">
+              <span class="co-name">El Corte Inglés</span>
+              <span class="co-sub">Retail · Madrid</span>
+            </div>
+            <span class="co-badge co-badge--current">Current</span>
+          </div>
+
+          <div class="co-item" aria-hidden="true" data-url="https://www.knowmadmood.com/es">
+            <div class="co-logo-wrap">
+              <div class="co-mark" style="background:linear-gradient(135deg,#7c3aed,#6366f1)">KM</div>
+              <img class="co-logo-img" src="https://logo.clearbit.com/knowmadmood.com" data-fallback="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://knowmadmood.com&size=128" alt="" loading="eager" onload="this.style.opacity=1;this.style.background='#fff'" onerror="coLogoError(this)">
+            </div>
+            <div class="co-text">
+              <span class="co-name">Knowmadmood</span>
+              <span class="co-sub">Tech Consulting · Madrid</span>
+            </div>
+            <span class="co-badge co-badge--current">Current</span>
+          </div>
+
+          <div class="co-item" aria-hidden="true" data-url="https://www.jumbotours.com">
+            <div class="co-logo-wrap">
+              <div class="co-mark" style="background:linear-gradient(135deg,#0369a1,#0ea5e9)">JT</div>
+              <img class="co-logo-img" src="https://logo.clearbit.com/jumbotours.com" data-fallback="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://jumbotours.com&size=128" alt="" loading="eager" onload="this.style.opacity=1;this.style.background='#fff'" onerror="coLogoError(this)">
+            </div>
+            <div class="co-text">
+              <span class="co-name">Jumbotours</span>
+              <span class="co-sub">Travel · Spain</span>
+            </div>
+            <span class="co-badge co-badge--past">Past</span>
+          </div>
+
+          <div class="co-item" aria-hidden="true" data-url="https://siigroup-spain.com/">
+            <div class="co-logo-wrap">
+              <div class="co-mark" style="background:linear-gradient(135deg,#0e7490,#06b6d4)">SII</div>
+              <img class="co-logo-img" src="https://logo.clearbit.com/siigroup-spain.com" data-fallback="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://siigroup-spain.com&size=128" alt="" loading="eager" onload="this.style.opacity=1;this.style.background='#fff'" onerror="coLogoError(this)">
+            </div>
+            <div class="co-text">
+              <span class="co-name">Concatel</span>
+              <span class="co-sub">IT Consulting · Spain</span>
+            </div>
+            <span class="co-badge co-badge--past">Past</span>
+          </div>
+
+          <div class="co-item" aria-hidden="true" data-url="https://www.btravel.com">
+            <div class="co-logo-wrap">
+              <div class="co-mark" style="background:linear-gradient(135deg,#c2410c,#f97316)">AV</div>
+              <img class="co-logo-img" src="https://logo.clearbit.com/btravel.com" data-fallback="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://btravel.com&size=128" alt="" loading="eager" onload="this.style.opacity=1;this.style.background='#fff'" onerror="coLogoError(this)">
+            </div>
+            <div class="co-text">
+              <span class="co-name">Avoris</span>
+              <span class="co-sub">Travel · Barceloviajes</span>
+            </div>
+            <span class="co-badge co-badge--past">Past</span>
+          </div>
+
+          <div class="co-item" aria-hidden="true" data-url="https://ejuniper.com/es/">
+            <div class="co-logo-wrap">
+              <div class="co-mark" style="background:linear-gradient(135deg,#065f46,#059669)">JNP</div>
+              <img class="co-logo-img" src="https://logo.clearbit.com/ejuniper.com" data-fallback="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ejuniper.com&size=128" alt="" loading="eager" onload="this.style.opacity=1;this.style.background='#fff'" onerror="coLogoError(this)">
+            </div>
+            <div class="co-text">
+              <span class="co-name">Juniper</span>
+              <span class="co-sub">Travel Tech · Spain</span>
+            </div>
+            <span class="co-badge co-badge--past">Past</span>
+          </div>
+
+          <div class="co-item" aria-hidden="true" data-url="https://www.banesco.com">
+            <div class="co-logo-wrap">
+              <div class="co-mark" style="background:linear-gradient(135deg,#004085,#0056b3)">BAN</div>
+              <img class="co-logo-img" src="https://logo.clearbit.com/banesco.com" data-fallback="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.banesco.com&size=128" alt="" loading="eager" onload="this.style.opacity=1;this.style.background='#fff'" onerror="coLogoError(this)">
+            </div>
+            <div class="co-text">
+              <span class="co-name">Banesco</span>
+              <span class="co-sub">Banking · Venezuela</span>
+            </div>
+            <span class="co-badge co-badge--past">Past</span>
+          </div>
+
+          <div class="co-item" aria-hidden="true" data-url="https://tcs.com.ve">
+            <div class="co-logo-wrap">
+              <div class="co-mark" style="background:linear-gradient(135deg,#1e3a8a,#1d4ed8)">TCS</div>
+              <img class="co-logo-img" src="https://logo.clearbit.com/tcs.com.ve" data-fallback="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://tcs.com.ve&size=128" alt="" loading="eager" onload="this.style.opacity=1;this.style.background='#fff'" onerror="coLogoError(this)">
+            </div>
+            <div class="co-text">
+              <span class="co-name">TCS</span>
+              <span class="co-sub">IT Services · Venezuela</span>
+            </div>
+            <span class="co-badge co-badge--past">Past</span>
+          </div>
+
+          <div class="co-item" aria-hidden="true" data-url="http://www.movilnet.com.ve/sitio/">
+            <div class="co-logo-wrap">
+              <div class="co-mark" style="background:linear-gradient(135deg,#b91c1c,#ef4444)">MOV</div>
+              <img class="co-logo-img" src="https://logo.clearbit.com/movilnet.com.ve" data-fallback="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.movilnet.com.ve/sitio/&size=128" alt="" loading="eager" onload="this.style.opacity=1;this.style.background='#fff'" onerror="coLogoError(this)">
+            </div>
+            <div class="co-text">
+              <span class="co-name">Movilnet</span>
+              <span class="co-sub">Telecoms · Venezuela</span>
+            </div>
+            <span class="co-badge co-badge--past">Past</span>
+          </div>
+
+        </div><!-- /.ticker-inner -->
+      </div><!-- /.ticker-wrap -->
+    </section>
+
+    <!-- STACK -->
+    <section id="stack">
+      <p class="section-label">Stack</p>
+      <div class="stack-grid">
+        <div class="stack-item">
+          <span class="stack-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h14l-1.5 10a2 2 0 0 1-2 1H8.5a2 2 0 0 1-2-1z"/><path d="M19 11h2a2 2 0 0 1 0 4h-2"/><path d="M9 5c0-1 1-2 1-3"/><path d="M13 5c0-1 1-2 1-3"/></svg></span>
+          <span>Java · Spring Boot</span>
+        </div>
+        <div class="stack-item">
+          <span class="stack-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+          <span>TypeScript · Node.js</span>
+        </div>
+        <div class="stack-item">
+          <span class="stack-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.5"/><circle cx="3" cy="12" r="2"/><circle cx="21" cy="6" r="2"/><circle cx="21" cy="12" r="2"/><circle cx="21" cy="18" r="2"/><line x1="5" y1="12" x2="9.5" y2="12"/><line x1="14.5" y1="10.8" x2="19" y2="6.8"/><line x1="14.5" y1="12" x2="19" y2="12"/><line x1="14.5" y1="13.2" x2="19" y2="17.2"/></svg></span>
+          <span>Apache Kafka</span>
+        </div>
+        <div class="stack-item">
+          <span class="stack-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="13" width="4" height="4" rx="1"/><rect x="8.5" y="13" width="4" height="4" rx="1"/><rect x="14" y="13" width="4" height="4" rx="1"/><rect x="5.5" y="8" width="4" height="4" rx="1"/><rect x="11" y="8" width="4" height="4" rx="1"/><rect x="8.5" y="3" width="4" height="4" rx="1"/></svg></span>
+          <span>Docker · Kubernetes</span>
+        </div>
+        <div class="stack-item">
+          <span class="stack-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9z"/></svg></span>
+          <span>AWS · Azure</span>
+        </div>
+        <div class="stack-item">
+          <span class="stack-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a4.5 4.5 0 0 1 0 9 4.5 4.5 0 0 1 0-9"/><path d="M3.5 12h17"/><path d="M12 3c-2.5 3-2.5 6 0 9s2.5 6 0 9"/></svg></span>
+          <span>OpenShift · On-Premise</span>
+        </div>
+        <div class="stack-item">
+          <span class="stack-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3H4a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1h5a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1z"/><path d="M9 14H4a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1h5a1 1 0 0 0 1-1v-5a1 1 0 0 0-1-1z"/><path d="M20 3h-5a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1h5a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1z"/><line x1="14" y1="18.5" x2="20" y2="18.5"/><line x1="17" y1="15.5" x2="17" y2="21.5"/></svg></span>
+          <span>Terraform · IaC</span>
+        </div>
+        <div class="stack-item">
+          <span class="stack-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.5"/><line x1="12" y1="2" x2="12" y2="9.5"/><line x1="12" y1="14.5" x2="12" y2="22"/><line x1="2" y1="12" x2="9.5" y2="12"/><line x1="14.5" y1="12" x2="22" y2="12"/><line x1="5.1" y1="5.1" x2="10.2" y2="10.2"/><line x1="13.8" y1="13.8" x2="18.9" y2="18.9"/><line x1="18.9" y1="5.1" x2="13.8" y2="10.2"/><line x1="10.2" y1="13.8" x2="5.1" y2="18.9"/></svg></span>
+          <span>Amazon Bedrock · Spring AI</span>
+        </div>
+        <div class="stack-item">
+          <span class="stack-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L3.5 5.5l1.5 12L12 21l7-3.5 1.5-12z"/><polyline points="8.5 16 12 7 15.5 16"/><line x1="9.5" y1="13.5" x2="14.5" y2="13.5"/></svg></span>
+          <span>Angular</span>
+        </div>
+        <div class="stack-item">
+          <span class="stack-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="2.5"/><path d="M4 6v12c0 1.38 3.58 2.5 8 2.5s8-1.12 8-2.5V6"/><path d="M4 12c0 1.38 3.58 2.5 8 2.5s8-1.12 8-2.5"/></svg></span>
+          <span>PostgreSQL · Oracle</span>
+        </div>
+        <div class="stack-item">
+          <span class="stack-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C7 2 4 5.5 4 9c0 2.5 1.5 4.5 3.5 5.5L6 21h12l-1.5-6.5C18.5 13.5 20 11.5 20 9c0-3.5-3-7-8-7z"/><line x1="9" y1="21" x2="9" y2="17"/><line x1="15" y1="21" x2="15" y2="17"/></svg></span>
+          <span>MongoDB · Couchbase</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FREE AUDIT -->
+    <section id="audit">
+      <div class="audit-inner">
+        <div class="audit-header">
+          <p class="section-label">Free audit</p>
+          <h3><span>Tell me about</span><br /><span>your project</span></h3>
+          <p>I'll analyze your current situation and come back with 3 concrete automations you can implement right now.</p>
+          <div class="audit-perks">
+            <span class="audit-perk">No commitment</span>
+            <span class="audit-perk">Response in 48h</span>
+            <span class="audit-perk">Real analysis, not a sales pitch</span>
+          </div>
+        </div>
+
+        <div class="audit-card">
+          <!-- Progress -->
+          <div class="audit-progress">
+            <div class="audit-prog-step active" id="prog-1">
+              <div class="audit-prog-num">1</div>
+              <span>About you</span>
+            </div>
+            <div class="audit-prog-line"></div>
+            <div class="audit-prog-step" id="prog-2">
+              <div class="audit-prog-num">2</div>
+              <span>Your project</span>
+            </div>
+          </div>
+
+          <!-- STEP 1 -->
+          <div class="audit-step active" id="audit-step-1">
+            <p class="audit-step-title">Who are you?</p>
+            <div class="audit-fields">
+              <div>
+                <label class="audit-label">Name *</label>
+                <input class="audit-input" id="a-name" type="text" placeholder="Full name" required />
+              </div>
+              <div>
+                <label class="audit-label">Email *</label>
+                <input class="audit-input" id="a-email" type="email" placeholder="you@company.com" required />
+              </div>
+              <div>
+                <label class="audit-label">Company / Project</label>
+                <input class="audit-input" id="a-company" type="text" placeholder="Company or project name" />
+              </div>
+              <div>
+                <label class="audit-label">Website</label>
+                <input class="audit-input" id="a-web" type="url" placeholder="https://" />
+              </div>
+            </div>
+            <div class="audit-form-nav">
+              <span></span>
+              <button class="audit-btn-next" onclick="auditNext()">Continue →</button>
+            </div>
+          </div>
+
+          <!-- STEP 2 -->
+          <div class="audit-step" id="audit-step-2">
+            <p class="audit-step-title">Your project</p>
+            <div class="audit-fields">
+              <div class="audit-field-full">
+                <label class="audit-label">Type of business</label>
+                <select class="audit-select" id="a-type">
+                  <option value="">Select one…</option>
+                  <option value="ecommerce">E-commerce / Online store</option>
+                  <option value="services">Professional services</option>
+                  <option value="saas">SaaS / Software product</option>
+                  <option value="startup">Startup</option>
+                  <option value="agency">Agency</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="audit-field-full">
+                <label class="audit-label">What do you want to improve?</label>
+                <div class="audit-chips" id="audit-chips">
+                  <span class="audit-chip" data-val="automate" onclick="auditChip(this)">Automate repetitive tasks</span>
+                  <span class="audit-chip" data-val="ai-support" onclick="auditChip(this)">AI customer support</span>
+                  <span class="audit-chip" data-val="integrations" onclick="auditChip(this)">Tool integrations</span>
+                  <span class="audit-chip" data-val="backend" onclick="auditChip(this)">Backend / APIs</span>
+                  <span class="audit-chip" data-val="web-app" onclick="auditChip(this)">Web or mobile app</span>
+                  <span class="audit-chip" data-val="architecture" onclick="auditChip(this)">Tech architecture</span>
+                  <span class="audit-chip" data-val="data" onclick="auditChip(this)">Data &amp; reporting</span>
+                </div>
+              </div>
+              <div class="audit-field-full">
+                <label class="audit-label">Tell me your situation *</label>
+                <textarea class="audit-textarea" id="a-desc" placeholder="Tell me briefly what you do, which processes are slowest or most repetitive, and what you would like to run on autopilot." required></textarea>
+              </div>
+            </div>
+            <div class="audit-form-nav">
+              <button class="audit-btn-back" onclick="auditBack()">← Back</button>
+              <button class="audit-btn-submit" id="audit-submit" onclick="auditSubmit()">Send &amp; request audit →</button>
+            </div>
+          </div>
+
+          <!-- SUCCESS -->
+          <div class="audit-success" id="audit-success">
+            <div class="audit-success-icon">✅</div>
+            <h4>Request received!</h4>
+            <p>I'll review your project and send you a personalised analysis within 48 hours. Check your inbox — and your spam just in case.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="contact-inner">
+        <p class="section-label">Let's build something</p>
+        <h3>
+          <span>Have a project</span><br />
+          <span>in mind?</span>
+        </h3>
+        <p>Let's build something together.</p>
+        <a href="mailto:jergesbello@roboteam.es" class="cta-button">jergesbello@roboteam.es</a>
+        <a href="https://www.linkedin.com/in/jerges-bello" target="_blank" rel="noopener" class="cta-button" style="margin-top:.75rem;background:none;border-color:#0a66c2;color:#0a66c2;">LinkedIn ↗</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <span>© 2026 Jerges Bello</span>
+    <div class="footer-links">
+      <a href="https://github.com/jerges" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/jerges-bello" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.roboteam.es" target="_blank" rel="noopener">roboteam.es</a>
+    </div>
+  </footer>
+
+  <script>
+    function scaleCards() {
+      ['front', 'back'].forEach(face => {
+        const box    = document.getElementById('bc-' + face + '-box');
+        const scaler = document.getElementById('bc-' + face + '-scaler');
+        if (!box || !scaler) return;
+        const scale = box.offsetWidth / 900;
+        scaler.style.transform = 'scale(' + scale + ')';
+        box.style.height = (507 * scale) + 'px';
+      });
+    }
+
+    /* ── THEME TOGGLE ── */
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      localStorage.setItem('theme', theme);
+    }
+
+    (function initTheme() {
+      const saved = localStorage.getItem('theme');
+      if (saved) applyTheme(saved);
+    })();
+
+    /* ── STAT COUNTER ── */
+    function animateCount(el) {
+      /* data-since se recalcula solo cada año; data-count es un valor fijo */
+      const target = el.dataset.since
+        ? new Date().getFullYear() - parseInt(el.dataset.since, 10)
+        : parseInt(el.dataset.count, 10);
+      const suffix = el.dataset.suffix || '';
+      const duration = 1400;
+      const start = performance.now();
+      const tick = (now) => {
+        const p = Math.min((now - start) / duration, 1);
+        const ease = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(ease * target) + suffix;
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      /* Theme button */
+      document.getElementById('theme-btn').addEventListener('click', () => {
+        const current = document.documentElement.getAttribute('data-theme');
+        const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const isDark = current === 'dark' || (!current && systemDark);
+        applyTheme(isDark ? 'light' : 'dark');
+      });
+
+      /* Corrige el valor de respaldo del HTML antes de que el contador arranque */
+      document.querySelectorAll('[data-since]').forEach(el => {
+        el.textContent = (new Date().getFullYear() - parseInt(el.dataset.since, 10))
+                       + (el.dataset.suffix || '');
+      });
+
+      /* Stats: animate when hero-stats becomes visible */
+      const statsObs = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.querySelectorAll('[data-count], [data-since]').forEach(animateCount);
+            statsObs.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.5 });
+      const statsEl = document.querySelector('.hero-stats');
+      if (statsEl) statsObs.observe(statsEl);
+
+      scaleCards();
+      window.addEventListener('resize', scaleCards);
+
+      const observer = new IntersectionObserver(
+        entries => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }),
+        { threshold: 0.1 }
+      );
+      document.querySelectorAll('section:not(#hero)')
+        .forEach(el => { el.classList.add('fade-in'); observer.observe(el); });
+
+      /* Las tarjetas de "Qué construyo" entran escalonadas, una detrás de otra */
+      const buildObs = new IntersectionObserver(
+        entries => entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.classList.add('visible');
+            buildObs.unobserve(e.target);
+          }
+        }),
+        { threshold: 0.15 }
+      );
+      document.querySelectorAll('.builds-grid .build-card-link').forEach((el, i) => {
+        el.classList.add('build-reveal');
+        el.style.setProperty('--rd', (i * 90) + 'ms');
+        buildObs.observe(el);
+      });
+
+      /* Servicios y stack entran igual de escalonados */
+      const staggerObs = new IntersectionObserver(
+        entries => entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.classList.add('visible');
+            staggerObs.unobserve(e.target);
+          }
+        }),
+        { threshold: 0.15 }
+      );
+      document.querySelectorAll('.stack-item').forEach((el, i) => {
+        el.classList.add('stack-reveal');
+        el.style.setProperty('--sd', (i * 55) + 'ms');
+        staggerObs.observe(el);
+      });
+      document.querySelectorAll('.services-grid .svc-card').forEach((el, i) => {
+        el.classList.add('svc-reveal');
+        el.style.setProperty('--sd', (i * 110) + 'ms');
+        staggerObs.observe(el);
+      });
+      document.querySelectorAll('.project-grid .project').forEach((el, i) => {
+        el.classList.add('project-reveal');
+        el.style.setProperty('--sd', (i * 120) + 'ms');
+        staggerObs.observe(el);
+      });
+      document.querySelectorAll('.process-grid .process-step').forEach((el, i) => {
+        el.classList.add('process-reveal');
+        el.style.setProperty('--sd', (i * 140) + 'ms');
+        staggerObs.observe(el);
+      });
+    });
+
+    (function () {
+      const wrap = document.querySelector('.ticker-wrap');
+      const inner = document.querySelector('.ticker-inner');
+      if (!wrap || !inner) return;
+
+      let dragging = false, startX = 0, baseX = 0, dragMoved = false;
+
+      function getX() {
+        return new DOMMatrix(getComputedStyle(inner).transform).m41;
+      }
+
+      function normX(x) {
+        const half = inner.scrollWidth / 2;
+        x = x % half;
+        if (x > 0) x -= half;
+        return x;
+      }
+
+      function startDrag(x) {
+        dragging = true;
+        dragMoved = false;
+        startX = x;
+        baseX = getX();
+        inner.style.animation = 'none';
+        inner.style.transform = `translateX(${baseX}px)`;
+        wrap.style.cursor = 'grabbing';
+      }
+
+      function moveDrag(x) {
+        if (!dragging) return;
+        if (Math.abs(x - startX) > 4) dragMoved = true;
+        inner.style.transform = `translateX(${normX(baseX + x - startX)}px)`;
+      }
+
+      function endDrag() {
+        if (!dragging) return;
+        dragging = false;
+        const curX = normX(getX());
+        const half = inner.scrollWidth / 2;
+        const delay = (Math.abs(curX) / half) * 50;
+        inner.style.transform = '';
+        void inner.offsetWidth; /* force reflow so animation restarts cleanly */
+        inner.style.animation = `ticker-scroll 50s linear ${-delay}s infinite`;
+        wrap.style.cursor = 'grab';
+      }
+
+      /* Click is a trusted user gesture on all browsers/iOS — use it for navigation */
+      wrap.addEventListener('click', e => {
+        if (dragMoved) return;
+        const item = e.target.closest('[data-url]');
+        if (item) window.open(item.dataset.url, '_blank', 'noopener');
+      });
+
+      wrap.addEventListener('mousedown', e => { startDrag(e.clientX); e.preventDefault(); });
+      window.addEventListener('mousemove', e => { if (dragging) moveDrag(e.clientX); });
+      window.addEventListener('mouseup', endDrag);
+      wrap.addEventListener('touchstart', e => startDrag(e.touches[0].clientX), { passive: true });
+      wrap.addEventListener('touchmove', e => { moveDrag(e.touches[0].clientX); e.preventDefault(); }, { passive: false });
+      wrap.addEventListener('touchend', endDrag);
+
+      wrap.style.cursor = 'grab';
+    })();
+
+    /* ── NOMBRE DEL HERO: máscara + barrido + imán ── */
+    (function heroName() {
+      const name = document.getElementById('hero-name');
+      const clip = name && name.querySelector('.hn-clip');
+      if (!clip) return;
+
+      const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // Parte la palabra en letras sin perderla para lectores de pantalla
+      const word = clip.textContent;
+      clip.setAttribute('aria-label', word);
+      clip.textContent = '';
+      const chars = [...word].map((c, i) => {
+        const s = document.createElement('span');
+        s.className = 'hn-ch';
+        s.textContent = c;
+        s.setAttribute('aria-hidden', 'true');
+        s.style.setProperty('--i', (i * 70) + 'ms');
+        clip.appendChild(s);
+        return s;
+      });
+
+      // Reparte el degradado para que las seis porciones formen uno continuo
+      function paintGradient() {
+        const base = clip.getBoundingClientRect();
+        if (!base.width) return;
+        chars.forEach(ch => {
+          const prev = ch.style.transform;
+          ch.style.transform = 'none';           // mide sin el desvío del imán
+          const r = ch.getBoundingClientRect();
+          ch.style.backgroundSize = base.width + 'px 100%';
+          ch.style.backgroundPosition = -(r.left - base.left) + 'px 0';
+          ch.style.transform = prev;
+        });
+      }
+
+      paintGradient();
+      addEventListener('resize', paintGradient);
+      // La fuente web cambia el ancho al cargar, así que hay que repintar
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(paintGradient);
+
+      if (reduced) { name.classList.add('done'); return; }
+
+      const REVEAL_END = 200 + 1050;             // retardo + duración de la máscara
+      name.classList.add('go');
+      setTimeout(() => name.classList.add('sheen'), REVEAL_END - 120);
+      setTimeout(() => name.classList.add('done'), REVEAL_END + 40);
+
+      // Imán: el radio acompaña al tamaño real de la tipografía
+      name.addEventListener('mousemove', e => {
+        if (!name.classList.contains('done')) return;
+        const radius = Math.max(220, parseFloat(getComputedStyle(name).fontSize) * 1.5);
+        chars.forEach(ch => {
+          const r = ch.getBoundingClientRect();
+          const dx = e.clientX - (r.left + r.width / 2);
+          const dy = e.clientY - (r.top + r.height / 2);
+          const dist = Math.hypot(dx, dy) || 1;
+          if (dist < radius) {
+            const f = (1 - dist / radius) * 26;
+            ch.style.transform = `translate(${-dx / dist * f}px, ${-dy / dist * f}px)`;
+          } else {
+            ch.style.transform = '';
+          }
+        });
+      });
+
+      name.addEventListener('mouseleave', () => {
+        chars.forEach(ch => { ch.style.transform = ''; });
+      });
+    })();
+
+    /* ── AUDIT FORM ── */
+    function auditChip(el) {
+      el.classList.toggle('selected');
+    }
+
+    function auditNext() {
+      const name  = document.getElementById('a-name').value.trim();
+      const email = document.getElementById('a-email').value.trim();
+      if (!name) { document.getElementById('a-name').focus(); return; }
+      if (!email || !/\S+@\S+\.\S+/.test(email)) { document.getElementById('a-email').focus(); return; }
+      document.getElementById('audit-step-1').classList.remove('active');
+      document.getElementById('audit-step-2').classList.add('active');
+      document.getElementById('prog-1').classList.remove('active');
+      document.getElementById('prog-1').classList.add('done');
+      document.getElementById('prog-2').classList.add('active');
+    }
+
+    function auditBack() {
+      document.getElementById('audit-step-2').classList.remove('active');
+      document.getElementById('audit-step-1').classList.add('active');
+      document.getElementById('prog-2').classList.remove('active');
+      document.getElementById('prog-1').classList.remove('done');
+      document.getElementById('prog-1').classList.add('active');
+    }
+
+    async function auditSubmit() {
+      const desc = document.getElementById('a-desc').value.trim();
+      if (!desc) { document.getElementById('a-desc').focus(); return; }
+
+      const chips = [...document.querySelectorAll('.audit-chip.selected')].map(c => c.dataset.val).join(', ');
+      const type  = document.getElementById('a-type').value;
+      const name  = document.getElementById('a-name').value.trim();
+      const email = document.getElementById('a-email').value.trim();
+      const company = document.getElementById('a-company').value.trim();
+      const web   = document.getElementById('a-web').value.trim();
+
+      const btn = document.getElementById('audit-submit');
+      btn.disabled = true;
+      btn.textContent = '⏳ Sending…';
+
+      const message = [
+        company ? `Company: ${company}` : '',
+        web ? `Website: ${web}` : '',
+        type ? `Business type: ${type}` : '',
+        chips ? `Needs: ${chips}` : '',
+        '',
+        desc
+      ].filter(Boolean).join('\n');
+
+      try {
+        const res = await fetch('https://formsubmit.co/ajax/jergesbello@roboteam.es', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify({
+            name,
+            email,
+            _subject: `🔍 Free audit request — ${company || name}`,
+            message,
+            _captcha: 'false',
+            _template: 'table'
+          })
+        });
+        const data = await res.json();
+        if (data.success === 'true' || data.success === true) {
+          document.getElementById('audit-step-2').style.display = 'none';
+          document.querySelector('.audit-progress').style.display = 'none';
+          document.getElementById('audit-success').style.display = 'block';
+        } else {
+          throw new Error('Server error');
+        }
+      } catch (e) {
+        btn.disabled = false;
+        btn.textContent = document.documentElement.lang === 'es'
+          ? 'Error — inténtalo de nuevo'
+          : 'Error — please try again';
+        setTimeout(() => {
+          btn.textContent = document.documentElement.lang === 'es'
+            ? 'Enviar y solicitar auditoría →'
+            : 'Send & request audit →';
+        }, 3000);
+      }
+    }
+  </script>
+</body>
+</html>
